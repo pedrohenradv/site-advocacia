@@ -259,10 +259,126 @@
     form{padding:1.6rem}
   }
   @media (prefers-reduced-motion:reduce){.revelar{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+  /* ===================== EFEITOS INTERATIVOS ===================== */
+  /* Barra de progresso de leitura */
+  .progresso{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--bege),#fff);z-index:80;pointer-events:none}
+
+  /* Cabeçalho compacto ao rolar */
+  header{transition:box-shadow .3s ease, background .3s ease}
+  header .nav{transition:height .3s ease}
+  header .logo-topo{transition:height .3s ease}
+  header.rolado{box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
+  header.rolado .nav{height:62px}
+  header.rolado .logo-topo{height:34px}
+  nav ul a:not(.nav-cta){position:relative}
+  nav ul a:not(.nav-cta)::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--bege);transform:scaleX(0);transform-origin:center;transition:transform .3s ease}
+  nav ul a:not(.nav-cta):hover::after,nav ul a.ativo::after{transform:scaleX(1)}
+  nav ul a.ativo{color:var(--bege)}
+
+  /* Abertura: entrada em sequência */
+  @keyframes sobe{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+  @keyframes surge{from{opacity:0;transform:scale(.96) translateY(20px)}to{opacity:1;transform:none}}
+  .hero-texto > *{opacity:0;animation:sobe .9s cubic-bezier(.2,.7,.2,1) forwards}
+  .hero-texto > *:nth-child(1){animation-delay:.1s}
+  .hero-texto > *:nth-child(2){animation-delay:.25s}
+  .hero-texto > *:nth-child(3){animation-delay:.45s}
+  .hero-texto > *:nth-child(4){animation-delay:.6s}
+  .hero-texto > *:nth-child(5){animation-delay:.75s}
+  .hero-texto > *:nth-child(6){animation-delay:.9s}
+  .hero-foto{opacity:0;animation:surge 1.1s .35s cubic-bezier(.2,.7,.2,1) forwards;perspective:900px}
+  .hero-foto img{transition:transform .25s ease-out;will-change:transform}
+  .hero-nome{animation:sobe .8s 1.2s both}
+
+  /* Destaque animado em "técnica, ética" */
+  .hero h1 em{position:relative;white-space:nowrap}
+  .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.08em;background:var(--bege);opacity:.55;transform:scaleX(0);transform-origin:left;animation:sublinha 1s 1.1s cubic-bezier(.6,.1,.2,1) forwards}
+  @keyframes sublinha{to{transform:scaleX(1)}}
+
+  /* Fundo vivo da abertura: luzes flutuantes + luz que segue o mouse */
+  .hero{isolation:isolate}
+  .hero .luz{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;z-index:-1;pointer-events:none}
+  .hero .luz.a{width:420px;height:420px;background:#3c6475;top:-120px;left:-80px;animation:flutua 16s ease-in-out infinite}
+  .hero .luz.b{width:340px;height:340px;background:#8f8a7e;bottom:-140px;left:40%;opacity:.22;animation:flutua 20s ease-in-out infinite reverse}
+  @keyframes flutua{0%,100%{transform:translate(0,0)}33%{transform:translate(60px,40px)}66%{transform:translate(-40px,70px)}}
+  .hero .holofote{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(520px circle at var(--hx,50%) var(--hy,50%),rgba(203,197,185,.13),transparent 60%)}
+  .hero:hover .holofote{opacity:1}
+
+  /* Texto rotativo das áreas */
+  .rotativo-linha{display:flex;align-items:center;gap:.6rem;margin:-1rem 0 1.8rem;font-size:.95rem;color:var(--prata)}
+  .rotativo{display:inline-block;color:var(--bege);font-weight:700;border-right:2px solid var(--bege);padding-right:4px;min-height:1.4em;animation:cursor 1s steps(1) infinite}
+  @keyframes cursor{50%{border-color:transparent}}
+
+  /* Botões: brilho que atravessa */
+  .btn{position:relative;overflow:hidden;isolation:isolate}
+  .btn::after{content:"";position:absolute;top:0;left:-75%;width:50%;height:100%;background:linear-gradient(110deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);z-index:1;pointer-events:none;transition:none}
+  .btn:hover::after{left:130%;transition:left .7s ease}
+  .btn-bege{animation:respira 3.2s ease-in-out 2s infinite}
+  @keyframes respira{0%,100%{box-shadow:0 0 0 0 rgba(203,197,185,.0)}50%{box-shadow:0 0 0 8px rgba(203,197,185,.14)}}
+
+  /* Cartões: inclinação 3D com reflexo de luz */
+  .area,.noticia,.passo{transform-style:preserve-3d;will-change:transform}
+  .tilt{transition:opacity .7s ease, transform .2s ease-out, box-shadow .25s, border-color .25s}
+  .tilt::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.35),transparent 45%);mix-blend-mode:soft-light;z-index:2}
+  .area.destaque.tilt::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(203,197,185,.25),transparent 50%);mix-blend-mode:normal}
+  .tilt:hover::before{opacity:1}
+  .area,.noticia,.passo{position:relative}
+  .area .ico{transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+  .area:hover .ico{transform:translateY(-4px) rotate(-6deg) scale(1.08)}
+  .area .link-zap{transition:gap .25s, color .25s}
+  .area .link-zap:hover{gap:.7rem}
+
+  /* Revelação ao rolar: variações e efeito cascata */
+  .revelar.da-esquerda{transform:translateX(-40px)}
+  .revelar.da-direita{transform:translateX(40px)}
+  .revelar.zoom{transform:scale(.94)}
+  .revelar.visivel{transform:none}
+  .titulo-sec h2{position:relative}
+  .titulo-sec h2::after{content:"";display:block;width:64px;height:3px;margin-top:.9rem;background:var(--bege);transform:scaleX(0);transform-origin:left;transition:transform .9s .25s cubic-bezier(.6,.1,.2,1)}
+  .visivel .titulo-sec h2::after,.titulo-sec.visivel h2::after,.visivel.titulo-sec h2::after{transform:scaleX(1)}
+
+  /* Fotos: zoom suave ao passar o mouse */
+  .sobre-foto,.online-foto{overflow:visible}
+  .sobre-foto img,.online-foto img{transition:transform .8s cubic-bezier(.2,.7,.2,1), box-shadow .8s}
+  .sobre-foto:hover img,.online-foto:hover img{transform:scale(1.025) rotate(-.4deg)}
+
+  /* Passos: linha que se desenha */
+  .passo{transition:transform .3s}
+  .passo .num{display:inline-block;transition:transform .4s}
+  .passo:hover .num{transform:scale(1.15)}
+
+  /* Perguntas: abertura suave */
+  details p{animation:abre .35s ease}
+  @keyframes abre{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+  summary{transition:color .2s}
+  summary:hover{color:var(--petroleo)}
+
+  /* WhatsApp: pulsação + balão */
+  .zap::before,.zap::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:onda 2.4s ease-out infinite;pointer-events:none}
+  .zap::after{animation-delay:1.2s}
+  @keyframes onda{from{transform:scale(1);opacity:.7}to{transform:scale(1.7);opacity:0}}
+  .zap-balao{position:fixed;left:92px;bottom:32px;z-index:61;background:#fff;color:var(--navy);font-size:.88rem;font-weight:700;padding:.6rem .95rem;border-radius:12px;box-shadow:0 12px 30px -12px rgba(0,0,0,.35);opacity:0;transform:translateX(-10px);transition:opacity .4s, transform .4s;pointer-events:none;white-space:nowrap}
+  .zap-balao::before{content:"";position:absolute;left:-6px;top:50%;width:12px;height:12px;background:#fff;transform:translateY(-50%) rotate(45deg)}
+  .zap-balao.mostra{opacity:1;transform:none}
+  .zap:hover + .zap-balao{opacity:1;transform:none}
+
+  @media (max-width:720px){
+    .rotativo-linha{margin:-.6rem 0 1.4rem;font-size:.9rem}
+    .zap-balao{left:88px;bottom:30px;font-size:.82rem}
+    header.rolado .nav{height:62px}
+  }
+  @media (hover:none){.tilt{transform:none!important}.tilt::before{display:none}}
+  @media (prefers-reduced-motion:reduce){
+    .hero-texto > *,.hero-foto,.hero-nome{opacity:1!important;animation:none!important}
+    .hero .luz,.btn-bege,.zap::before,.zap::after,.rotativo{animation:none!important}
+    .hero h1 em::after{animation:none;transform:scaleX(1)}
+    .tilt{transform:none!important}
+  }
 </style>
 </head>
 <body>
 
+<div class="progresso" aria-hidden="true"></div>
 <header>
   <div class="wrap nav">
     <a href="#inicio" class="marca" aria-label="Pedro Henrique Advogado, início"><img src="img/logo-horizontal.png" alt="Pedro Henrique Advogado" width="720" height="125" class="logo-topo"></a>
@@ -284,11 +400,13 @@
 
 <main>
 <section class="hero" id="inicio" style="padding:0">
+  <span class="luz a" aria-hidden="true"></span><span class="luz b" aria-hidden="true"></span><span class="holofote" aria-hidden="true"></span>
   <div class="wrap hero-grid">
     <div class="hero-texto">
       <span class="eyebrow">Advocacia · Ipatinga e Vale do Aço · Online em todo o Brasil</span>
       <h1>Seus direitos defendidos com <em>técnica, ética</em> e proximidade.</h1>
       <p class="lead">Direito Bancário, Criminal, Trabalhista, Cível, Família e Sucessões, Trânsito e Previdenciário. Atendimento presencial no Vale do Aço e online para clientes de todo o país.</p>
+      <p class="rotativo-linha">Atuação em <span class="rotativo" id="rotativo">Direito Bancário</span></p>
       <div class="hero-acoes">
         <a class="btn btn-bege" href="https://wa.me/5531987291603?text=Ol%C3%A1%2C%20Dr.%20Pedro%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20falar%20sobre%20o%20meu%20caso.%20Vou%20explicar%20por%20%C3%A1udio." target="_blank" rel="noopener">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
@@ -602,6 +720,7 @@
 <a class="zap" href="https://wa.me/5531987291603?text=Ol%C3%A1%2C%20Dr.%20Pedro%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20falar%20sobre%20o%20meu%20caso.%20Vou%20explicar%20por%20%C3%A1udio." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
   <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
 </a>
+<div class="zap-balao" id="zap-balao">Fale com o advogado 👋</div>
 
 <script>
   document.getElementById('ano').textContent = new Date().getFullYear();
@@ -655,6 +774,112 @@
     ok.innerHTML = 'Mensagem pronta. <a href="' + url + '" target="_blank" rel="noopener">Toque aqui para abrir o WhatsApp e enviar</a>.';
     ok.style.display = 'block';
   });
+
+  /* ===================== EFEITOS INTERATIVOS ===================== */
+  (function(){
+    const reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const toque = window.matchMedia('(hover: none)').matches;
+
+    // Barra de progresso + cabeçalho compacto
+    const barra = document.querySelector('.progresso');
+    const topo = document.querySelector('header');
+    let pedido = false;
+    function aoRolar(){
+      const h = document.documentElement;
+      const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
+      if (barra) barra.style.transform = 'scaleX(' + p + ')';
+      if (topo) topo.classList.toggle('rolado', h.scrollTop > 40);
+      // Parallax leve da foto da abertura
+      const foto = document.querySelector('.hero-foto img');
+      if (foto && !reduz && h.scrollTop < 900) foto.style.translate = '0 ' + (h.scrollTop * 0.08) + 'px';
+      pedido = false;
+    }
+    window.addEventListener('scroll', () => { if (!pedido){ pedido = true; requestAnimationFrame(aoRolar); } }, {passive:true});
+    aoRolar();
+
+    // Menu: destaca a seção visível
+    const links = [...document.querySelectorAll('#menu a[href^="#"]:not(.nav-cta)')];
+    const secoes = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    if ('IntersectionObserver' in window){
+      const spy = new IntersectionObserver(es => es.forEach(e => {
+        if (e.isIntersecting){ links.forEach(a => a.classList.toggle('ativo', a.getAttribute('href') === '#' + e.target.id)); }
+      }), {rootMargin:'-45% 0px -50% 0px'});
+      secoes.forEach(sx => spy.observe(sx));
+    }
+
+    // Texto rotativo (efeito de digitação)
+    const rot = document.getElementById('rotativo');
+    const areasTxt = ['Direito Bancário','Direito Criminal','Direito Trabalhista','Direito Cível','Família e Sucessões','Direito de Trânsito','Direito Previdenciário'];
+    if (rot && !reduz){
+      let i = 0, pos = areasTxt[0].length, apagando = true;
+      (function passo(){
+        const alvo = areasTxt[i];
+        if (apagando){ pos--; rot.textContent = alvo.slice(0, pos); if (pos <= 0){ apagando = false; i = (i + 1) % areasTxt.length; } setTimeout(passo, 45); }
+        else { const nv = areasTxt[i]; pos++; rot.textContent = nv.slice(0, pos); if (pos >= nv.length){ apagando = true; setTimeout(passo, 2200); } else setTimeout(passo, 85); }
+      })();
+    }
+
+    // Luz que segue o mouse na abertura + inclinação da foto
+    const hero = document.querySelector('.hero');
+    const fotoBox = document.querySelector('.hero-foto img');
+    if (hero && !toque && !reduz){
+      hero.addEventListener('mousemove', ev => {
+        const r = hero.getBoundingClientRect();
+        const x = ev.clientX - r.left, y = ev.clientY - r.top;
+        hero.style.setProperty('--hx', x + 'px'); hero.style.setProperty('--hy', y + 'px');
+        if (fotoBox){
+          const rx = ((y / r.height) - .5) * -6, ry = ((x / r.width) - .5) * 8;
+          fotoBox.style.transform = 'perspective(900px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg)';
+        }
+      });
+      hero.addEventListener('mouseleave', () => { if (fotoBox) fotoBox.style.transform = ''; });
+    }
+
+    // Cartões com inclinação 3D e reflexo
+    function aplicaTilt(el, forca){
+      if (toque || reduz || el.dataset.tilt) return;
+      el.dataset.tilt = '1';
+      el.addEventListener('mousemove', ev => {
+        if (!el.classList.contains('tilt')) { el.style.transitionDelay = ''; el.classList.add('tilt'); }
+        const r = el.getBoundingClientRect();
+        const x = (ev.clientX - r.left) / r.width, y = (ev.clientY - r.top) / r.height;
+        el.style.setProperty('--mx', (x * 100) + '%'); el.style.setProperty('--my', (y * 100) + '%');
+        el.style.transform = 'perspective(800px) rotateX(' + ((.5 - y) * forca) + 'deg) rotateY(' + ((x - .5) * forca) + 'deg) translateY(-4px)';
+      });
+      el.addEventListener('mouseleave', () => { el.style.transform = ''; });
+    }
+    document.querySelectorAll('.area').forEach(el => aplicaTilt(el, el.classList.contains('destaque') ? 3 : 7));
+    document.querySelectorAll('.passo').forEach(el => aplicaTilt(el, 6));
+    // Notícias são carregadas depois: aplica quando aparecerem
+    const grid = document.getElementById('noticias-grid');
+    if (grid && 'MutationObserver' in window){
+      new MutationObserver(() => grid.querySelectorAll('.noticia').forEach(el => aplicaTilt(el, 6))).observe(grid, {childList:true});
+    }
+
+    // Efeito cascata nos grupos de cartões e direções variadas
+    document.querySelectorAll('.areas-grid .area, .passos .passo').forEach((el, k) => { el.style.transitionDelay = ((k % 3) * 0.12) + 's'; });
+    document.querySelector('.sobre-foto')?.classList.add('da-esquerda');
+    document.querySelector('.sobre-texto')?.classList.add('da-direita');
+    document.querySelector('.online-foto')?.classList.add('da-esquerda');
+    document.querySelector('#form-contato')?.classList.add('da-direita');
+    // Remove o atraso depois da entrada, para o efeito de inclinação responder na hora
+    document.addEventListener('transitionend', ev => { if (ev.target.classList && ev.target.classList.contains('visivel')) ev.target.style.transitionDelay = ''; });
+
+    // Botão principal "magnético"
+    if (!toque && !reduz){
+      document.querySelectorAll('.btn-bege, .btn-zap').forEach(b => {
+        b.addEventListener('mousemove', ev => { const r = b.getBoundingClientRect(); b.style.transform = 'translate(' + ((ev.clientX - r.left - r.width/2) * .12) + 'px,' + ((ev.clientY - r.top - r.height/2) * .25) + 'px)'; });
+        b.addEventListener('mouseleave', () => { b.style.transform = ''; });
+      });
+    }
+
+    // Balão do WhatsApp aparece sozinho por alguns segundos
+    const balao = document.getElementById('zap-balao');
+    if (balao){
+      setTimeout(() => balao.classList.add('mostra'), 4000);
+      setTimeout(() => balao.classList.remove('mostra'), 10000);
+    }
+  })();
 </script>
 </body>
 </html>
