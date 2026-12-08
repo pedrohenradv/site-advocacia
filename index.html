@@ -537,6 +537,32 @@
     .tema-btn{width:38px;height:38px}
   }
   @media (prefers-reduced-motion:reduce){.lt-item,.lt-linha,.jq-in,.tri-etapa{transition:none!important;animation:none!important}.lt-item{opacity:1;transform:none}}
+
+  /* ===================== AVALIAÇÕES ===================== */
+  .avaliacoes{padding:5.5rem 0;background:var(--off)}
+  .av-selo{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;background:#fff;border:1px solid #e3ddd2;border-radius:16px;padding:1rem 1.3rem;margin-bottom:1.6rem;text-decoration:none;color:var(--texto);max-width:640px;transition:box-shadow .2s,border-color .2s}
+  .av-selo:hover{border-color:var(--bege);box-shadow:0 14px 28px -20px rgba(27,45,55,.5)}
+  .av-selo b{font-size:1.5rem;color:var(--navy)}
+  .av-selo small{display:block;color:var(--suave);font-size:.84rem}
+  .av-ver{margin-left:auto;font-weight:700;font-size:.9rem;color:var(--petroleo)}
+  .av-est{color:#f5b301;letter-spacing:.08em;font-size:1rem}
+  .av-trilho{display:flex;gap:1.2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.3rem .2rem 1rem;scrollbar-width:thin}
+  .av{flex:0 0 calc((100% - 2.4rem)/3);scroll-snap-align:start;margin:0;background:#fff;border:1px solid #e3ddd2;border-radius:var(--raio);padding:1.4rem;display:flex;flex-direction:column;gap:.9rem}
+  .av-topo{display:flex;align-items:center;gap:.8rem}
+  .av-topo strong{display:block;color:var(--navy);font-size:.98rem}
+  .av-topo .g{margin-left:auto;flex:none}
+  .av-ini{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--petroleo);color:var(--off);font-weight:700;flex:none}
+  .av blockquote{margin:0;color:var(--grafite);font-size:.95rem;line-height:1.6;flex:1}
+  .av figcaption a{font-size:.82rem;font-weight:700;color:var(--petroleo);text-decoration:none}
+  .av-nota{font-size:.8rem;color:var(--suave);margin-top:.6rem}
+  @media (max-width:1000px){.av{flex:0 0 calc((100% - 1.2rem)/2)}}
+  @media (max-width:720px){.avaliacoes{padding:4rem 0}.av{flex:0 0 86%}.av-ver{margin-left:0;width:100%}}
+  body.escuro .avaliacoes{background:#0f1a20}
+  body.escuro .av,body.escuro .av-selo{background:#1a2a33;border-color:#2a3b45;color:#dfe3e6}
+  body.escuro .av-topo strong,body.escuro .av-selo b{color:#f1ede6}
+  body.escuro .av blockquote{color:#cfd5d8}
+  body.escuro .av figcaption a,body.escuro .av-ver{color:var(--bege)}
+  body.escuro .av-selo small,body.escuro .av-nota{color:#a9b2b7}
 </style>
 </head>
 <body>
@@ -719,6 +745,55 @@
       </ul>
       <a class="btn btn-navy" href="https://wa.me/5531987291603?text=Ol%C3%A1%2C%20Dr.%20Pedro%21%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20falar%20sobre%20o%20meu%20caso.%20Vou%20explicar%20por%20%C3%A1udio." target="_blank" rel="noopener">Agendar atendimento</a>
     </div>
+  </div>
+</section>
+
+
+<section class="avaliacoes" id="avaliacoes">
+  <div class="wrap">
+    <div class="titulo-sec revelar">
+      <span class="eyebrow">Avaliações no Google</span>
+      <h2>O que dizem <em>no Google</em></h2>
+      <p>Trechos reproduzidos sem alteração do perfil público do escritório no Google. Confira cada uma delas na fonte original.</p>
+    </div>
+    <a class="av-selo revelar" href="https://www.google.com/maps?cid=17807998011759030932" target="_blank" rel="noopener">
+      <svg class="g" width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.1 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.2c-.4-1.3-.7-2.7-.7-4.2s.3-2.9.7-4.2v-5.7H4.5C3 17.1 2 20.4 2 24s1 6.9 2.5 9.9l7.3-5.7z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.9 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg>
+      <span><b>5,0</b> <span class="av-est">★★★★★</span><small>18 avaliações no Google · conferido em 08/12/2026</small></span>
+      <span class="av-ver">Ver todas no Google ↗</span>
+    </a>
+    <div class="av-trilho revelar">
+      <figure class="av">
+        <div class="av-topo"><span class="av-ini">I</span><div><strong>Iago R.</strong><span class="av-est" aria-label="5 estrelas">★★★★★</span></div><svg class="g" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.1 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.2c-.4-1.3-.7-2.7-.7-4.2s.3-2.9.7-4.2v-5.7H4.5C3 17.1 2 20.4 2 24s1 6.9 2.5 9.9l7.3-5.7z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.9 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg></div>
+        <blockquote>Quero deixar minha avaliação ao Dr. Pedro, advogado, pelo excelente atendimento, profissionalismo e dedicação. Um profissional atencioso, competente e comprometido em esclarecer as dúvidas e buscar as melhores soluções para seus clientes. Transmite confiança, segurança e demonstra conhecimento no que faz.</blockquote>
+        <figcaption><a href="https://www.google.com/maps?cid=17807998011759030932" target="_blank" rel="noopener">Avaliação publicada no Google ↗</a></figcaption>
+      </figure>
+      <figure class="av">
+        <div class="av-topo"><span class="av-ini">J</span><div><strong>Jaider S.</strong><span class="av-est" aria-label="5 estrelas">★★★★★</span></div><svg class="g" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.1 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.2c-.4-1.3-.7-2.7-.7-4.2s.3-2.9.7-4.2v-5.7H4.5C3 17.1 2 20.4 2 24s1 6.9 2.5 9.9l7.3-5.7z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.9 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg></div>
+        <blockquote>Excelentíssimo profissional, demonstrou grande conhecimento, segurança e clareza durante todo o processo. Recomendo de olhos fechados e contrataria seus serviços novamente!</blockquote>
+        <figcaption><a href="https://www.google.com/maps?cid=17807998011759030932" target="_blank" rel="noopener">Avaliação publicada no Google ↗</a></figcaption>
+      </figure>
+      <figure class="av">
+        <div class="av-topo"><span class="av-ini">J</span><div><strong>João Pedro A.</strong><span class="av-est" aria-label="5 estrelas">★★★★★</span></div><svg class="g" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.1 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.2c-.4-1.3-.7-2.7-.7-4.2s.3-2.9.7-4.2v-5.7H4.5C3 17.1 2 20.4 2 24s1 6.9 2.5 9.9l7.3-5.7z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.9 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg></div>
+        <blockquote>Um profissional excelente que presta um atendimento humanizado. Gratidão pelos seus serviços, Dr Pedro !</blockquote>
+        <figcaption><a href="https://www.google.com/maps?cid=17807998011759030932" target="_blank" rel="noopener">Avaliação publicada no Google ↗</a></figcaption>
+      </figure>
+      <figure class="av">
+        <div class="av-topo"><span class="av-ini">J</span><div><strong>João Vinicius O.</strong><span class="av-est" aria-label="5 estrelas">★★★★★</span></div><svg class="g" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.1 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.2c-.4-1.3-.7-2.7-.7-4.2s.3-2.9.7-4.2v-5.7H4.5C3 17.1 2 20.4 2 24s1 6.9 2.5 9.9l7.3-5.7z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.9 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg></div>
+        <blockquote>Muito profissional , clareza no atendimento Honesto ,rápido e objetivo nos retornos, muito inteligente no que faz e proativo.</blockquote>
+        <figcaption><a href="https://www.google.com/maps?cid=17807998011759030932" target="_blank" rel="noopener">Avaliação publicada no Google ↗</a></figcaption>
+      </figure>
+      <figure class="av">
+        <div class="av-topo"><span class="av-ini">C</span><div><strong>Cássio F.</strong><span class="av-est" aria-label="5 estrelas">★★★★★</span></div><svg class="g" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.1 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.2c-.4-1.3-.7-2.7-.7-4.2s.3-2.9.7-4.2v-5.7H4.5C3 17.1 2 20.4 2 24s1 6.9 2.5 9.9l7.3-5.7z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.9 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg></div>
+        <blockquote>Trabalha com transparência e dedicação em cada caso assumido. Preza por prestar um bom serviço ao cliente, tem bom conhecimento jurídico e está alinhado a um bom grupo de profissionais que juntos possuem boas práticas em colaboração mútua e sinergia em resolução dos casos.</blockquote>
+        <figcaption><a href="https://www.google.com/maps?cid=17807998011759030932" target="_blank" rel="noopener">Avaliação publicada no Google ↗</a></figcaption>
+      </figure>
+      <figure class="av">
+        <div class="av-topo"><span class="av-ini">M</span><div><strong>Maria Eduarda</strong><span class="av-est" aria-label="5 estrelas">★★★★★</span></div><svg class="g" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.2-3.8 6.5-9.5 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.1 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.2c-.4-1.3-.7-2.7-.7-4.2s.3-2.9.7-4.2v-5.7H4.5C3 17.1 2 20.4 2 24s1 6.9 2.5 9.9l7.3-5.7z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.9 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg></div>
+        <blockquote>Excelente profissional<br>Muito atencioso e justo<br>Super recomendo</blockquote>
+        <figcaption><a href="https://www.google.com/maps?cid=17807998011759030932" target="_blank" rel="noopener">Avaliação publicada no Google ↗</a></figcaption>
+      </figure>
+    </div>
+    <p class="av-nota">Avaliações escritas espontaneamente pelos próprios clientes no Google; os nomes aparecem abreviados por discrição. Cada caso é único e as avaliações não representam promessa de resultado.</p>
   </div>
 </section>
 
