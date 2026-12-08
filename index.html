@@ -1140,8 +1140,18 @@
       {id:'previdenciario', nome:'Direito Previdenciário', em:'🛡️', sit:['Aposentadoria','Benefício negado ou cortado pelo INSS','Auxílio por incapacidade ou perícia','BPC/LOAS','Pensão por morte ou auxílio-reclusão','Outra situação no INSS']},
       {id:'outro', nome:'Outro assunto', em:'💬', sit:['Prefiro explicar direto pelo WhatsApp']}
     ];
+    const URG_AREA = {
+      bancario:'bloqueio de conta, busca e apreensão ou prazo correndo',
+      criminal:'prisão, audiência, prazo ou intimação',
+      trabalhista:'audiência marcada ou prazo correndo',
+      civel:'citação, audiência ou prazo correndo',
+      familia:'pensão em atraso, audiência ou prazo correndo',
+      transito:'suspensão da CNH, prazo de recurso ou audiência',
+      previdenciario:'benefício cortado, perícia marcada ou prazo correndo',
+      outro:'audiência, prazo ou intimação'
+    };
     const URG = [
-      {em:'🚨', t:'É urgente: prisão, audiência, prazo ou intimação', msg:'É urgente (prisão, audiência, prazo ou intimação).', urg:true},
+      {em:'🚨', t:'', msg:'', urg:true},
       {em:'⏱️', t:'Aconteceu nos últimos dias', msg:'Aconteceu nos últimos dias.'},
       {em:'📅', t:'Já faz algum tempo', msg:'Já faz algum tempo.'},
       {em:'💡', t:'Quero entender meus direitos', msg:'Quero entender meus direitos.'}
@@ -1177,6 +1187,8 @@
       liga(lista, o => { r.sit = o.t; e3(); rolarAteCaixa(); });
     }
     function e3(){ etapa = 3;
+      const u = URG_AREA[r.area.id] || URG_AREA.outro;
+      URG[0].t = 'É urgente: ' + u; URG[0].msg = 'É urgente (' + u + ').';
       moldura(3, '<h3 class="tri-pergunta">Existe alguma urgência?</h3><p class="tri-ajuda">Isso ajuda o advogado a priorizar o retorno.</p>' + opcoes(URG));
       liga(URG, o => { r.urg = o; e4(); rolarAteCaixa(); });
     }
