@@ -1,30 +1,6 @@
 {
- "atualizado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
  "itens": [
-  {
-   "area": "bancario",
-   "data": "2026-12-23",
-   "titulo": "Como um morto e um falso banco estão por trás de fraude fiscal bilionária",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMzN1YU9kUXdNbnVZQ2d4V3Z5NW5kSTRJWTFwOF9XNVF4TzBJTElISUNVSUFZOVRNOXdDd0xLUTJMWklMVDdLWlNCQ1gxTENCWXhZSmxudG9kWkJRUnhfbmJIMFQteG1NNFJTZEo5MkRhY1l2aVpiWWoySmxDWFhuV2lIa2tXUUNVMWFLX184aXdpMnZUVnJqRjNfUUtpM1hhNDFBYmY0cEpTM0lwQ1J4Zk1rWTRyUk1UWDdOckVuZkx3Mno3WVln?oc=5",
-   "fonte": "Metrópoles"
-  },
-  {
-   "area": "criminal",
-   "data": "2026-12-24",
-   "titulo": "Suspeito de homicídio é preso após 27 anos foragido da Justiça no Maranhão",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZHBoRmxCZEN2dy13OFBTMUM2UUFlRzRuYm9udWlDUnkzSHJpM1lOMWtjSVNmVGU2NjdBVzFpdVJVT0JrZkdtc3VpdV9HTHBSNWpuYjBrdFFzcWYtM0RnRU5JT3NQMDBQMldrNEZHcXdCc1FjU1F4UndTRzNfeHFEMXllQmZkRmgwOFBfOXJjMk9FTjd4d0djYXB1cDd6QUJNSXNOZFJYRTdNTHNDdTVxWEh5b9IBwgFBVV95cUxOaUlDRTgydllUeTJRY29FRUh4blZzUlhkeHdIVXVwYWtaMWUybllMWVgtNWNHU0hnel9iYU03MnZPVTFZWVBOLXdoUll1UkRxU3NCdndYeVRWLXV6Nkw2X1pkaVRONXZLVmlCLV9BVmJfb0RTTVRWRlNsblNqSUNEVVFmQ2Iza2Rrdy1ueXJmZmI5b3VabzlOM21jX3NWbi00VHVDVEpxTEZ4ME1mekF6elc5R1pIQkQyRmJXX1BOWVZVdw?oc=5",
-   "fonte": "g1"
-  },
-  {
-   "area": "trabalhista",
-   "data": "2026-12-24",
-   "titulo": "TST mantém condenação por dispensa discriminatória de supervisora com fibromialgia",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQemRSWXpQRHVZNlVSc21aeFlVWV96ZUJNZFhDYnYzUU9sbmJvSVo4SkNPRkVKT3g4UGtDSzgwWjdRaU9TdzNfajZZRW8ydU56UFFETUg1OV9ZTS1uT3o5SlNFcnJIYlFaRXZrYi1aT0xES3hyRHczN0lVaVFaS2xxTTQ1QnBRdF9SdnZ1algwQm41d1diSGVROWxWM29TSVZHM2xJRmpfWWlCRTJ5?oc=5",
-   "fonte": "Migalhas"
-  },
   {
    "area": "bancario",
    "data": "2026-12-23",
@@ -32,6 +8,110 @@
    "resumo": "",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeVVadk5Ib3kxMGhmMTlteUduTVZuckpkUDJjV2NvbGtfS1hXM0w1b1dNYkpab3hYRjRFdXM5WmN4TnY5eWVuRkVIU1l0QVhYYW9xRWVRNFVSZHd5TFRTVlFnNkIxdUhZNThEeGdKaHFzM3J4VEp1bzJJcG9jMVJSQ0lhQ2NKWFo5bmFNdFMwVGJpcUw5Szd0bDB5WS15Rk9oT1JoamRjbVVfdms?oc=5",
    "fonte": "Consultor Jurídico"
+  },
+  {
+   "area": "criminal",
+   "data": "2026-12-25",
+   "titulo": "Seção criminal do STJ experimenta relevância sob risco do HC",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3I1NUh2R3FoR2NvMi1aSlZQbnV0TUtXbzdzLVIxdVFRdDNUV1AyS3ZHZGZFQkV5Wm1mdDNudDJVTkl5Q25OT1VZUHk2S3hOaGNxSktmUl9uRnIzeWZtYjRwMElpQXlZOWwtaHRWX0hsUEgyTEJaRnc4NEl5aURYOEhXYkE5MklpUzZyZFFzUno5TXpmdzdycTd1dW5VUldIR2UxSg?oc=5",
+   "fonte": "Consultor Jurídico"
+  },
+  {
+   "area": "trabalhista",
+   "data": "2026-12-25",
+   "titulo": "O TST e o financiamento de atividades sindicais",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcmhGN3F5RkZ0T3NMOFZjd2UtOXFGZ1VMaEduME5wS05FUS1DRG43cTlNVFNIZHRQazlZRkpFUlBVNHk1aFNPblhnZ2htMFUwLUl3VmhVNHhCWElJSGRYTGJtRHBqeWNJNmxXWWtCUUdnYnNlTUVXMG5Ia1FfNVJqVkZ2Um9kUmRMbUE?oc=5",
+   "fonte": "Consultor Jurídico"
+  },
+  {
+   "area": "bancario",
+   "data": "2026-12-21",
+   "titulo": "TJBA condena banco a devolver valores cobrados e indenizar idoso por empréstimo irregular",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTlQwSy1QcXBtMG5wMVp2UGNoVFowNHdhRDlLRXdIcm1Lbk5YeEJyWDBTWTFlYnVpZ3J4YTRnMnE5UWdhallaYWsyX1JfZldBTGtkZmFyeVp6TzFUbUxWS0k4dk5FXzFhWjExeGVrUWVxM005UjVfX1k2YVFlOVB3d1RXejVhNFl0RTY5RVRQVzl4UEZEYnBBVEVLTGpDTlRVaEFOdzBDUHdzRDBOa0dqaWtHNEVLWWlVRDdUZzRB?oc=5",
+   "fonte": "Tribunal de Justiça do Estado da Bahia"
+  },
+  {
+   "area": "civel",
+   "data": "2026-12-25",
+   "titulo": "Juíza condena advogada que reteve R$ 15 mil de cliente e fixa dano moral",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWt1UzluZi1HSmNnc1EwLTRvMklkNVZzLVBHN1RrTkM5RTE4ZDAtX3ItWWMzNVZNdGp4TzJ3UnptcjB1NDNSR3hDVHAtZkNLRE5WenZpRldjTHlIZmREc0xGa3BOTlE3TTNrUVZNS2ZVaXdsX3RoTnhuMkNTUmZWZERMMnZyZFF4LTVYMXp3U1M3X3RCWF9Mbjc0Mno?oc=5",
+   "fonte": "Migalhas"
+  },
+  {
+   "area": "transito",
+   "data": "2026-12-25",
+   "titulo": "Motorista sem CNH e embriagado invade casa com carro em Londrina",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQVZiTFB4TnhBbEkwdUQ5dnhEZmF5NVpYaVd5aUgydmdFWW5SZFpLNFdoUndmUG5IMUY5dktNRm5ReVNfUHVwSVVxMkhtZDV0RVFNNUl0XzNnaUhTblBTQW9pN1o0ajlEZzhVUmJGZXVJZ3htSjFDWTRLYnluNXFjTmZLS3JURHhzRDFtcmpNSi1DRDhYWU1tSHoySjdHMkYxUVIzbUlTUU16V20tVUJ1Uy1Jak1fYVNXM2FEZTRjOXFlU283M2JnMmJfbUNHdzE5d1B5NndsdlN2bU9sSElpVTFHNER5SHpTYS1lUdIB-wFBVV95cUxNMTRHbHRtODF3c09USVpYUEV6M1BHbzlLMVlqbUdjTnpJSFZrUnZUMmZuSzZFejhMaUtESDNNN2h5eFprM2VhNUlxQk9IQnFPWnpqSEhDM0hCczZtWU5hdDBCR0pFY2U4dms1dUxneThUQmhjQUNpbTNYRW1XX1UxUmtWRlN1Yy1ZUkNRaW5HeTdGbWhpV3hMRjNFSmVmOTlDaXJqUXBpLWZIS0UzRmZMMXczUW9ZTzZ0czVNTXNJMlRhMk56S0RsUFdoMXZpbmVWLVNsOE1JU2lPa0lQSjRaY1VnSmtleU9RODd3cFhyT1R3NW9WNklEVWpLcw?oc=5",
+   "fonte": "g1"
+  },
+  {
+   "area": "previdenciario",
+   "data": "2026-12-25",
+   "titulo": "INSS retoma pagamentos após o Natal em 28/12 – veja datas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52aDdvd1ZQZzFRazQwd3VtSjgtNXIwUDhSNzBuZUlMdWFOLXRaUEZRS3VpdVF1OXczemNJeUZnY0VCN1ZNallabFRNUkVuUXdnZjVrR1FGNkxHY0Q1RV9BV0VZMTlqZlloREFkeHlfd28wcXR1TW1kVQ?oc=5",
+   "fonte": "IstoÉ Dinheiro"
+  },
+  {
+   "area": "criminal",
+   "data": "2026-12-25",
+   "titulo": "Justiça determina prisão preventiva de homem que esfaqueou ex em supermercado na Grande BH",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdDZTVTRkN2xOVkMxOU1QclpiTTE5MUs4a2tYTFdvV3VjRnl2eHMtRkFGb2h4ZEpmSVlIeXg5bDRuVG1rVUF1RFg5Vmd4THdyWXE3VmRmSHc0amlMQzg1QnNWNll1M05yaHNYem9VVUd3Q29Od2t4ZEh4Q2c5YVhsT19Sa1ZLcjA4OWVZN2NKbEMxNWdzanBxY2liTFlYZXNSeDdyYzlBbG82WWtZenNNN2RlMUExLVBNV0IzdWJNMFVIa3VONmkxTWdmek5OTjFEUU1teUV0X1RncDlkZEZtZXd4bkFNTGfSAfYBQVVfeXFMTktYelJuNmN2TFV3dlFrY24wbG16bVVIamhnTURma0NwTEhvLTZzODV4bG4zdWdMeC01ajVDQWNXTDFjQ2NGZ3VKZDR0X0E1U1NFemhTY1h2S2VXZGp2MlB0UnhkZlJYSDB4c2JaVUp5MzZrcjloa2JseEhvbHhMdUtXaVdMTG1NSm1lcE83LXdjbDd1UmZLQXRKX0lJNlNJblZnZ1NWdjdwRVJ1OFFxZG5DNTVRdktnMUt3Z1g3eXgwRWM3amlQeWFuTFpsYkxhc2ZqSGgtQ1FUdzZmc3pWUmdEYmZrdi1CSUc1cUs2YmdYYXNUbFNn?oc=5",
+   "fonte": "g1"
+  },
+  {
+   "area": "trabalhista",
+   "data": "2026-12-25",
+   "titulo": "TST condena McDonald’s a indenizar gestante mesmo sem certidão de nascimento da criança",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVno2Ymo3YTVITnlJY1k1OUpac0k3d2t1VGxmNVhyeXcxVnl0c1dYbFk5V0FxMk15aHg4bERPREo4dUVtbjkzOTk0dHczNVRVbTFPSTM2amd0VU5POTFDNEdvemRaMm9TQjNwdDJYT3I5a2pIVWdycG52MG10R0JnYk01NkNzMUxtTHFCN3ZjdEtTczUwQkRCVnVEaVdBMjRTZ05aWmNZWDNrLWpfb29n?oc=5",
+   "fonte": "Migalhas"
+  },
+  {
+   "area": "civel",
+   "data": "2026-12-23",
+   "titulo": "Ex-esposa não deve aluguel por imóvel usado como moradia dos filhos, decide STJ",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWG5ZSUowamFGS013SWsxbmxsU1VpSEplZGNVZDEtczhxVlR6SUYyeGRoMGFER3JlNzdfU2preE9Hc0ZzaVI1clk1Yk5JdHkwbWF3RWRMM3lHRzU1bDZPenpXcHVMeVFReWNwdy1HX2dfTG5Bei1nTGl1RTVhN181dWJxX1hQX3plVXpncGlscm1INU5odTZjSk5BNTQ2aUszMVlac3VuOVVzbms?oc=5",
+   "fonte": "Migalhas"
+  },
+  {
+   "area": "transito",
+   "data": "2026-12-25",
+   "titulo": "Fim da escala 6x1, nova CNH e isenção do IR: as leis que mudaram a vida dos brasileiros em 2026",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZTdRZ3pobVFHV0JVUHlRNDN3Y2dKYWN2bXZGZ2toSVdCSEVwVkFLRVlHc3dibEdpLWdUc2hYdkpXYlFGaVB2M01rQWh0SzlXakxrdU42NDFsaVEwdVJnZ2VrcFBab3FQU1FpU1NCN0tDMnZFd1Z3TjBBUkF4UDRHQXdHVXVjOEs0Sm5DUFN0b2hjSnVEcENhRGtEOVFMYmZhS2gwTGE3TENGMDVicjFWcEpCeGstd2JodkFJ?oc=5",
+   "fonte": "Exame"
+  },
+  {
+   "area": "previdenciario",
+   "data": "2026-12-25",
+   "titulo": "Careca do INSS e ex-chefe do órgão passam de 400 dias presos, e defesas alegam tratamento desigual",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPb1hkd29tTmJPaWp0LU1iYUx4X29KMFpranVfODBkUlYzUEYzNFFJZlBuMGRFRy10eWdPYWxEdWl2cTllN3EzQjlLb2o3RklTUWNVb2c0cmVSbXgtbkZUMUVSQVpOaTFLeTB3VEw3SVlpcFFweGtPekRpV3Rxc29FOHZEM0U0cHlzb28xMW81akZKb1ZFeW4yalJPVEJxWjVRVWtnVW5IbnphTmxkRVZMb3owZThpSm10empkeUhUMXlEdkhEODM5YTBvN3lfT3NRZ2tLR1VCbTVlZFR0OGdIWXZBUQ?oc=5",
+   "fonte": "Folha de S.Paulo"
+  },
+  {
+   "area": "criminal",
+   "data": "2026-12-24",
+   "titulo": "Inteligência artificial e processo penal: riscos da falsa neutralidade algorítmica",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdElzZnVjRjZBdXBHNGtabm9kNTZIZUlZbHpuYWJ1eW5IaEJ2Y3o3SlRwTFRqcDJFR3JpRWMwMmljTXpaT0FGLXRaZXR3eU16cVIzYlduQnNoNnZXTVBIeERmQUhVVV81SkJMck5nc0FfTTFJdUFjakphck1KLW11Ukp4dUI2bWRVekJBazhUb3FtcEVQdENFWGt4aHl4b3ZOQjVvXzRlSWpXdlBRaS1wdEI2X2tOZ1NYaUk0?oc=5",
+   "fonte": "Consultor Jurídico"
+  },
+  {
+   "area": "trabalhista",
+   "data": "2026-12-24",
+   "titulo": "FGTS terá R$ 144,5 bilhões para moradia em 2027; veja regras",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcmFkRGw5bFFKVkRmeVk5VmFYWGtVN3lGV2FnUWZzTzhyUUNVak9xUEFKaHBIZ3pJT2lwZWR4dnc3SXdQZ2FkWDJMemJaRFd5NENKUUFZVHQ5ZmlBVEhod19DSjFNVXR1VTlpNUl2LU4zcjJUcld5ME1JZW1HMS1tbmVXclZlZ1RrbUw5YTE5SlBYSUY5NDlBdFpwZWtZV2YycXM4amVNazJGVUlDVWphYndQazdzaVBZVVd4b3h3WjZyd3RtZXc?oc=5",
+   "fonte": "UOL Notícias"
   },
   {
    "area": "civel",
@@ -51,43 +131,27 @@
   },
   {
    "area": "previdenciario",
-   "data": "2026-12-24",
-   "titulo": "Aposentadoria pode ficar mais distante para trabalhadores a partir de 2027",
+   "data": "2026-12-25",
+   "titulo": "Como postura de Danilo leva Flamengo a querer mantê-lo no clube após a aposentadoria dos gramados",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNN0p0Z3hKSTNtem9PS3lZNVc3eGtrNFoxZ2tyc3RkVV9XM3hOVHF3aVdXdXc2YWdiZHVZSEZZTmU5eTFmbEE4cHJJeXRaY3puQ3BKVW05aTRQN0V6dk04Nk90Y1c5bGsybmNHdnR5TlFWeEpjSTV1ZWFJaGYwLWlhUGZEeDJlYlJtTkx5c3Zwc1N2dFlVRllzR2pHcUtEb2paRXJhb3lLUmYwUnZRbDFoZTVhNUxxX2phbWFIenNya2U1Y2pzeXdPelVtNnZrd1NoVktzM2pSeGxuQmFuZGR6UlZMOG12Mkp6Y0ZDcmdERklzZWhLWnluemNDb1BsNF9tbTlradIBkwJBVV95cUxOTTFINWs3SmhBQkZTZE91T2xvbEI5M3pmXzdUUzBhcWU5aVVaYWR1QjBBMlVJd2ZEOTg3MXlaZWpKVnJ1Z3NXYkJPQTA2OG5rVDlEdU5PVEpJUWtsVDNmOEFma1M1RHdLRFl3LWkyMlNxMG5RU2tUMlIwblRtUjZ4eEhaTnFJanJfd3B0WHpPQUFFdU1nVXZMWE01SE1yem5GSFowVjItdzctak8yV2ItRXhXOHFJY0twZXFMS2EyOXJra3JWcmNrczFUX1F0UVh4cVJXWlBoWHZqd25lMllvMFN1enJSVnMyVFRnVWR2Q25UX1hIN3NDTXN0QzY1ZURieEJrSXFqRkpZRURqX1lsVnVPcw?oc=5",
-   "fonte": "g1"
-  },
-  {
-   "area": "bancario",
-   "data": "2026-12-23",
-   "titulo": "Japão avalia flexibilizar regras de separação operacional entre bancos e corretoras",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS2JmRTNOYXFVaEhLZTFyaE9IV3FReWRHZFJKNWFDY2ZidW5NSWlzaWhQbzF2bWlCSTFQZEFRMk9BdzRyY1RJNGl3QmNkbE8ya1FsNTJXZFhwOW9Fejl6U3k2RnpvclV0QkJPckxwNVJrSWVGd0VjZjZyS01yU2FYWU1Ia0ktdzFHZWFlcVpwQzYtSUNFaXQxOVd5VVJKcHRTTnl0c2VkWjRZT1N2UDVzMXBfczlRSHg3OU4tS0lwclNBR29ELU1PN3MwY1ZENkxxZjlhS9IB4wFBVV95cUxPbUc2bG9BTWZoaVBCYmZ1ZERvNUpkc3NjejlsQmhqcjNRY1loc2N6T01GWEttZEd6aDh6cVljUVdJYTNYYVRmd192d1M5MzBDLUtnUkhLX3p4MG01ajZyQXhtYVBVY2JZMXE4WnBTMFlETE5GdzJUVDlGN3B1bTVzeUExN3lIUjhESllRRDlwTEdtaGFtVjBxQnhVelZDWU1KR0hpbHlSektiWEhpMUFIck5EUndtRi1wbnk2aDdsOUtseVB6dFFKLUczODZSdVJSb1hRem5BdVRjd2FTN0wydHVNSQ?oc=5",
-   "fonte": "Valor Econômico"
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMjExYUdwR3pCeG9obS1qcWk1QU40Z1M1SDZMR2lobUtJc2tDaWlTYl9RbTA0YlV6blpKcjBXdnlmMnFNQnRZMWhnNE5XaW4wT2VJY3pURzA2VEs5NFNiZ1YyNlJRRjU0a0huOGozbTJmWGJXaXRrUnlmWmE5eWx2SzNZTlJSN00taUpRaWh4SzhkdXJFRWRBc2RYOGxhdTNKSllRR0tGdnFVdzN4QnpPdWJVM0JpYlM1OTY0WUtxdUIxUXZrUjgtWGNSVm1KcXU4M08wQWJYSmdyUmI4YkREQU5lZk9FZmFMWWZUSTM1Mkh0b09FZm5ROVVRWmlwS2VIQ1RJ0gGSAkFVX3lxTE1QcTA2LVVoYnhmVGhmZlFHSDdfakR0bHBCM0NFUC1IQXNsbTNWQjFXc1djYVJiMkk3cGd3RXNHRzZNSy01WmVWdEFjOGVkY3FfYWF2cHFPcVZTbHI1RUU5dUQ3RWtFdG9BZ1NRYjJCUXpOYnM2aEl2NUhfbFF0LW9FcXBpekl3U0lYWmhPaDRINGJ2amRPcXJseEZidzdwcDJ2QVhXT0RkRzc0YkhuRnNNV3dNTFZhOUpadVRCVHBkLXhoN1RUeVBrTlMyV0VqeVlVUlAtTFN0aUZpbFBlXzNSQ0czU0R4cWxSdW9sNVEzUlVrUW9DZTRGZ1JWZHU1QVVvZFZkT3ZfU044N2hlOXdIZnc?oc=5",
+   "fonte": "O GLOBO"
   },
   {
    "area": "criminal",
-   "data": "2026-12-23",
-   "titulo": "Justiça decreta prisão preventiva de motorista flagrado com meia tonelada de maconha após bater carro roubado",
+   "data": "2026-12-24",
+   "titulo": "Justiça decreta prisão preventiva de homem que esfaqueou ex-companheira em supermercado em MG",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUx0VUdPZFVuNUw2ZVpuRXMxSVdWZDd1Q1VITXFyV2JycXk1TmNVNWtYeEx5Z2JiUUdjaGpRTVF5MVpYUk5rM2pFMUFudmNEWGdHUFY1T211LUxqb2RvOWc1RlN4UU02NlJTY0NNZk5saVdMXzFsamM1QUl4RVVyZWpqQXZTLTBBRURuUk1Tb0J0TmpDdEZPMGRZU0tQSktIVVQ0Y29Yc3VvMS1NMlZsVkdlWlZIWXIzWjRzWExqNkRyTzFhaVg5LUwyOFBmeGJZMlNaaS1VX01GOHB5RGdvUHYtM0dNTzVDMW1kc3lOTVY4dUVOZjZr0gGGAkFVX3lxTE94ZkxELVNxbVRlZFlkdHM2SUdVZUh3MmZiUUZXdGdiczFLUEZDakNDWDhUbXpjbGE5bHMzRHZITVZwY3N4MW41YzROa0FFXzJ3cXRUbldJVTZyRDRheWIyaFRlc0FmSFNyZkxfcFZWUzVkR2tBTTVtMk81MzktODZjcFlOUGtlRVVmY0JRUGNQWjB1emdRVm1vTjA2bFN6LUI1YXBkSVZBNEVvREFFeWFOTXRVY0NkeV9TUXJiUmhDbVNxT0xqc1BsWE1zOVZwTzNVVFoyQnRERk1ya3VTSnNieTQ4UzNEUVdRWm9PNDZ4UjVLNXdfWGVSa1hZX2dKMUJ1dlFhYkE?oc=5",
-   "fonte": "g1"
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2VuRVpFd0xkYXlzdmNSX1FoRXgtWUUtQVhOekZyczdFSVNkUmhlUERDQ2RUaURsRmgzS3Z2Ykdob1g3bnNid1luSGpQSnAxRXRQWTE4b29pekVVRDBuMWVKUWd6OGZ4YllzdGdzT3Q4bjF6ZW8xdGRnZ1JQYi1Xb080bVNENy1LS2FNZUFqRHQ1aXZ6ZUVnd3RYZ1ZqeGVSLU5yMm9YV01oVzN3QTdWYUZndDZBbnJNeGMybllXOTRyd2FUX3VSazlVeE1tSHhDMHg0WDVNQQ?oc=5",
+   "fonte": "R7"
   },
   {
    "area": "trabalhista",
    "data": "2026-12-24",
-   "titulo": "O que da Justiça do Trabalho chega ao STF por reclamação",
+   "titulo": "TST mantém condenação por dispensa discriminatória de supervisora com fibromialgia",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVEJOeWkyZ2JoNTdZcnEwbkROZ1B3LUFJUVJRN1l5NkVwWlB1dlB0UHdKb3RUNWxhRHdkM215OGtKTjJxdGw0MWQyN2NsMEJ0X1BNQTBLU0dqWkxFd2tRZTJ3dGp5b195WW9EX2NGNjFBLXVhcFJaUlMxQ2hhZDJLNjNSQ2FLaE1PS1A3LWRySEw1bHhzdHJQb1p5OVU3UUVHX3RmMzNhb3NXQzR3dDY3bHFSbEU3TlpDSTJkSVdYQWFXVGwtMjlVUm5NdEVqelE?oc=5",
-   "fonte": "JOTA"
-  },
-  {
-   "area": "bancario",
-   "data": "2026-12-22",
-   "titulo": "Reeleito pelo Amazonas, Plínio Valério defende mudanças no STF e no Banco Central",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa1M4UDA5Q0c0cWJGR05YY1I1bC0tX2lhWk5BS3hBX0N0bXhnUnNtSzRCMWgtX3psOF9sV3R5Q2J4RzR6NDhNTVlac1BYbWxQZVpPeGJCeXU4RjlvYi00WkRhNHRGNERGaHg0cHlpYzhtX2pPb090Z1YwYkZNZlI5SnhRM0pRQWNWc3BuZWFENTg4eG9YT2FaRTM4NHhXT05BYzRXSklDdV9DM3dKMTBSdTBrR19EaHlSV2pqU1ROTGZ4OGhOUzhSbkxIWkM1Rm1CNkVJLTNMbFhrc3ZFVmc?oc=5",
-   "fonte": "Agência Senado"
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQemRSWXpQRHVZNlVSc21aeFlVWV96ZUJNZFhDYnYzUU9sbmJvSVo4SkNPRkVKT3g4UGtDSzgwWjdRaU9TdzNfajZZRW8ydU56UFFETUg1OV9ZTS1uT3o5SlNFcnJIYlFaRXZrYi1aT0xES3hyRHczN0lVaVFaS2xxTTQ1QnBRdF9SdnZ1algwQm41d1diSGVROWxWM29TSVZHM2xJRmpfWWlCRTJ5?oc=5",
+   "fonte": "Migalhas"
   },
   {
    "area": "civel",
@@ -108,34 +172,26 @@
   {
    "area": "previdenciario",
    "data": "2026-12-24",
-   "titulo": "Licença-paternidade dobra em janeiro: veja quem tem direito e como será o pagamento do novo benefício do INSS",
+   "titulo": "IMG_3930.JPG — Instituto Nacional do Seguro Social - INSS",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeWJsUFRtdlpEVXdpYTQzNFlXd1BmVmVDNmRxM2NTcEtVZFd0TjdZMkZuSDU3VlhkTGtaODFUOUQ1S3JGaE50dzV6SnlUV3lTM0VTQWxpeFhiQVB1WEUteVZvbFNvZ1I5QUstV095by1YRmkybW5wYm0tdmxtMDduU2RDMndodjF1UnFQOHZJYjFRSDJqZC12eW9KR0RneW5KYmpGc1NaSXg3Z0xPWkJJOHBmMllBSjFJbXh3N0NuX2RFTDk2WDk1MHp1azJGOXNvZ0tqbDAyWjZobm15Q0RscmtSMmdvdHVzUmxOYTliSTAxUTV1aUsyeUVpSdIBigJBVV95cUxQNE1HSzlPUUFrTmhBSllmS2JiV2s4Nkw3WUxSNFM1ZDNRaEFZOUxKZmlwa1NpdjZ6Q243cGlRMDI4bm45dkRGSDJTUnFKMUVsMDF0YjJzRF9XWnZzNnZCc040eGtxUGhGcVY5bUgxei1UVDhsRDlBaFlfaTMzMmhYeU9SNDh0c3l0dWd4aUx0QmlUSS1VVG9JMjdYVzZGNzFTa1ZodWVmRmZVZFJUdVY5dklzWnJoMVB4T3hNSlFVRkQzWTM3clpnMFgzcHE4WmZRRGhqSnMzT3Rqano3Vk1UZGNzOUF6NGp5c3IyRWtPSFVpQXE1N2loUnUwZW5SYS02VTRYYnhQcnpMZw?oc=5",
-   "fonte": "O GLOBO"
-  },
-  {
-   "area": "bancario",
-   "data": "2026-12-21",
-   "titulo": "Justiça condena banco a indenizar aposentado e devolver em dobro descontos de empréstimo irregular na BA",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGQzUlItdktteGNCWDJkRzFhTTlmdVh1RjU1Q1R6UjF6bkVINlozVXpKaWZ6Q3B2N3JzQ0Z4akl5b2VuQk4xemJqM3BHSGk0bjEzSGV1VmhJSjRXSDdnSkJaZWRjNG93bnFFbVdTdzBxS2Q2cWtXTklqTjd5TUVQLXlRcXZlNUFNb0t6dThZOHRnWWhHTDJXZGF2THRpTzRaUWtRLThMaHfSAbcBQVVfeXFMTVV1dENyOW1ncDNLQmpQajNFZVpDa25wcUo4Qkl4aGx0eGNKUVY3ckNxdHc1Rm1pX3FHQkJhUFhZRGtLd2JJRUJ3X1VfU0JLNkZFaC1TQ25takVNaEhkTjdpOXhRVnNJc3lkWmNoTFlxaGx3RFA0Zm1oaVh6VzFzTVg5YW1SQUVUaWFLZE9XR3hTUmszMG5jZG5GelRlc0Z6b0F6ekVobDFMd0JNdUJYMG1JdWdaUTdR?oc=5",
-   "fonte": "g1"
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQazdNZENsWDdTQUVkRjRWdkhGakd5UTByN1dSWFFyM2l5dEprOU51UGlDWExEdmN4ZUI4MGVVbU96R3o3b01lR2VqMHYxRnQxdHhnY1pEdzdmV3BaNWtmQzM3eGM2WU9haUp6aUVZdmNnSjNmYUUzR0NmbVFuNXBTc0FZZlQwLWYzT21fQkZWWlVRZC1LU1c2SDNWQXdxdGVSdUM1RlQwNjctN2g4a2ZXRnMxeVhPdGYzYXpV?oc=5",
+   "fonte": "www.gov.br"
   },
   {
    "area": "criminal",
-   "data": "2026-12-23",
-   "titulo": "STJ mantém presa acusada de levar drogas e 130 celulares a presídio",
+   "data": "2026-12-24",
+   "titulo": "Atraso de presídio em pena curta autoriza prisão domiciliar, diz desembargador",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFVFN1B3U3o3S1J1N0o5TVRKTFlMNHhzVmRXdjA0cDNLU0pwUWMzN0lSRzlieW1OenlpUkx4VEpFeHR6WnVrdGYyMFVVU2tYeXFLbC12SFljR21aWGtFRlQyc2ZZUXZHbk5FX0hGYXFHN1FyODVrTklWNTZRcFlYU0RkakNrYnhjUWc3em5nLXk1emVKeDcydXRSdUZUeVNyTmFtUXp0TXIzVkdOcE84?oc=5",
-   "fonte": "Migalhas"
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbkZWOS1udjZkMTR3NTlRZUlhb2JEWFc3d25fYlhidTRTblFpUkZSaEw4NnB5Uy0wYlFRM1BLMzJpcndYOXhRSkJmOVB6MlVZRXpQanA2ek9XWmdEcG5MUVZZdVQwNVpPYU8zR1RKa2NLeTB1WHF5Mzd1NGhxN0tuYkxjd1ctZVZnRWFCR2VKUktGNGVyYjFxM2FBTG5rMDFob1hrb0ludVJkbWJfRDdKYy1B?oc=5",
+   "fonte": "Consultor Jurídico"
   },
   {
    "area": "trabalhista",
    "data": "2026-12-24",
-   "titulo": "Mediações no TST mantêm acordos coletivos e suspendem greves no setor aéreo",
+   "titulo": "O que da Justiça do Trabalho chega ao STF por reclamação",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVllOV3drQnVQY1JYVmN6R2gzOG4zSnhzM05FSGtJRVZiaGJBYkVaVFJQc0F5QVFtT0hpS21YelBESHpRT0hERzRMVUh4QkxsVFVUdmVoSGZPZVBTUktQRW81aFZqRmg0UlB6N0JRaHM5YU9XLXQzeVExRTRwQlZXYThsbzJjRGFWNks4Wg?oc=5",
-   "fonte": "TST"
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVEJOeWkyZ2JoNTdZcnEwbkROZ1B3LUFJUVJRN1l5NkVwWlB1dlB0UHdKb3RUNWxhRHdkM215OGtKTjJxdGw0MWQyN2NsMEJ0X1BNQTBLU0dqWkxFd2tRZTJ3dGp5b195WW9EX2NGNjFBLXVhcFJaUlMxQ2hhZDJLNjNSQ2FLaE1PS1A3LWRySEw1bHhzdHJQb1p5OVU3UUVHX3RmMzNhb3NXQzR3dDY3bHFSbEU3TlpDSTJkSVdYQWFXVGwtMjlVUm5NdEVqelE?oc=5",
+   "fonte": "JOTA"
   },
   {
    "area": "civel",
@@ -156,90 +212,10 @@
   {
    "area": "previdenciario",
    "data": "2026-12-24",
-   "titulo": "OAB questiona regras do ajuste fiscal para precatórios e benefícios do INSS",
+   "titulo": "Mendonça revoga prisões de ex-diretor do INSS e de dirigente da Conafer",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUlQyWkNKenlzMk56dFBLWU1HVUlrcnNDUXZWX0NYNlhxRlpKQnBwdlFONjUyZVhiX0ZqS3A5blZobDBZTlM2OUl4YmkyMzk4eVk4aEh2Ui1VNHpqVDZfaUU5QXkzN3F4Z0tyZ3Fnelo0TW50YzBRSVNTRm9CN0lKcU5JWE5MeXBDY0pzQTVhRzI5VzVqdWRyT3gtbldhaXBtbFg2cFBMellrOVJwankxWjRwazlHNkZxVXc?oc=5",
-   "fonte": "STF"
-  },
-  {
-   "area": "criminal",
-   "data": "2026-12-23",
-   "titulo": "Defesa de Vorcaro pede a Mendonça que reveja prisão preventiva ainda durante o recesso do STF",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVGhlalV5WkhZeTdTVUxvaTVpc3ZPMFJ3LThXSE0yZ1FlaDBOX2hyMlVoSXRpZ0EwMFNKZDZsVWJDVVVtMXhZZy1OZWFpdEdwMGZDUTBGcU5MNDA0Sm45ZVRPQ1BELWx0SFREMHFGbG01VG1UUzYyYWc2cWEtUFlFeGtJN0tHUUZPb1BqTjJpUFNhd1dqZHViYmZoLWJpSFFIUUJrR2JhVzM2aHRNQmtIZGFOVjRrSUxKa0s5WTdRZ2tCSFRBV01CWDI5NEM?oc=5",
-   "fonte": "CNN Brasil"
-  },
-  {
-   "area": "trabalhista",
-   "data": "2026-12-23",
-   "titulo": "Negociação no TST suspende greve de petroleiros",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JdEFfY0hmUkJ1WmpRNUFUZUoxdzY4OUNqNlVZdHdSVHVDUkhjM0IyaGhISGlndjRpd05IRTNrbWtQbV9yQktrVVBrSDI4cTFpQUFGWFJLVUsxaExzQ0tQemtPWUFHZlJRYWNvX0dLOFQxZHc3enY0eE4zTE8?oc=5",
-   "fonte": "TST"
-  },
-  {
-   "area": "civel",
-   "data": "2026-12-18",
-   "titulo": "Os limites da responsabilidade solidária no comércio eletrônico",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdHM5WWtzQWVrVk1JQjllR0oxLVhZeEJpYmYtMlpldThwc004LV84b3RBR0tOSmc0d1FaLTY3SC1MTzBOOWQtMWxhWHc5WWRVT3F5N2pkMEgzZDQxejkycjVWdmdxQ3c2Ti1DME10TVhHbnNlZ21TOFBvWUZKQkR2aGUxNDdSYXRzMGsxV1hodzJNWmNfeGp4YVpPMnRoeUVsYXE2azZocTg?oc=5",
-   "fonte": "Migalhas"
-  },
-  {
-   "area": "transito",
-   "data": "2026-12-23",
-   "titulo": "Passageira de moto morre após acidente com carreta em Belém; mototaxista não tinha CNH",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZzdwUXNlMzFnSDR5d2w0TUdUWnhSQ2RwWm41eHdvSDdkMFlhSG1sSWtxVmVwakpxLV9GWmRHWkxTcUNoTk9qcGNWaVo0X3FNV2RPNFRDMWlCb2FHOWZrYzZBd2hIdDFrcnNLVHU4NDVJUDFwdTBoYnBtOEtiVHpxZVNkUUd5RG1BYUFEbDJoaFpzRnBNdnpVSzZJYnRGaUNWcDh1MzhiSldkTHVCTXRxNW01NmlCUUdUazc3MDVIQ3J5ajRVU2Mwak52b0NqSGM1Z0U4aVVB0gHkAUFVX3lxTE4wZTJVSUZIMFdmNWlILWNESVpCcDNsNHMyM0ttS2xvczJndm0yQ1YzTmJFdGxDM0E2a0VLZ21ndU1QZGZLcUZtSDJ2djN2aGl5RTUyYlB6SHNtaTJZcTh4bEY0b2lNUGFVSHUteUhsN01ibGRDRklEOHBPZ3BZLVA2aTZRWVJHVmMtYUNKQTNiTEQ4YXZPdHNua3h4dEVBTHhUeTEzZXh5dVh4RXQ1T3AwWDhPdVh4SDhyVUMzS19iSHFFR2xTUHNDMzRUM1NXWlJuM3dSaTRHMlZYRUx2dkQ3ZV9SeQ?oc=5",
-   "fonte": "g1"
-  },
-  {
-   "area": "previdenciario",
-   "data": "2026-12-24",
-   "titulo": "Mendonça manda soltar ex-diretor do INSS e dirigente da Conafer",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1ZwNHNNU3VMX1QySzdpQmx0X2RBTTVOUFNFLUdSdE04Si1EcGRKa0V0RElkY2lPNUFSX1JudDQ1NWUzM1lVTFBnZmFCRTdmZjk4cjFDVTdxZ0FFTFMzb3Z1akRJVWYyZmhlOS1JM1dRb0lrMGI3R293TFBRLUtkSDZ3cEgyemNMZlJRWTJEekZBZ0VhY2JpWWtHdDhTMFdGQzdJTkJWSGVzUQ?oc=5",
-   "fonte": "Migalhas"
-  },
-  {
-   "area": "criminal",
-   "data": "2026-12-23",
-   "titulo": "Justiça - Vistoria técnica avalia protótipos de 37 veículos adaptados para a Polícia Penal",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNVRkU2RMMHpvdkpITUVnaElDV1ZRaS1YWHFHcnZ0ejFOQTVYNWcxdmxucm45ZWRLQkd3UXNDdjluTGFCVFYydVV3cGRYclpfNXNRRTZ3MHhQcXBOUldITWFYVFNVTll6RVpzMXRUV3JBY1BpTlViNF9DemZGNkRKWUt0S3MzcWw1UnN3ei1UcTREOFk4NS1DTWdzZWhrcmdXSXFuSWtNUlFYOW1w?oc=5",
-   "fonte": "ro.gov.br"
-  },
-  {
-   "area": "trabalhista",
-   "data": "2026-12-23",
-   "titulo": "Marítimos suspendem greve após mediação do TST",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WZVZEYVAwdjNHcTJmaVBNWkNUSGswYlpsQzlYY1F5blNKTmpvb194cUNWeUtVZURpOW56UklCbjlYUi1PaWdsT2I3LTNWbnJVbmp0NVBVNk1qa012cDZVRVI1aXZBbElUc1p6YjI0YjFQMzZyZS0tYS0tZw?oc=5",
-   "fonte": "TST"
-  },
-  {
-   "area": "civel",
-   "data": "2026-12-18",
-   "titulo": "Justiça nega indenização de R$ 300 mil a família de paciente achado morto após fugir de clínica",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFBZVE85SGtQZ1YyOWZYUDJqdEN2d0c1YVJWa0d3RGtxTUFPZVZ1SVBzVmR3UVdPTTNEa3lrZ3lQZVc4T1dfNlY3UDBXNFMtQ09zazNQV1AyWWJ4QXhoaHpVVlZkYWxOZ1BXZ0dPNXZaZTFEeHZUNTV0N1BUWmJxQjNMN3FXNlcyNFQtbFdLRUVQUWNmTnZJMnI0cFZRU1ZxZGhvZUpFaGwtMjdUTERzclpPdm8xRU1lcF94b1h3V3U2OUptQTh1Vl9Xc1c2eHRYVTRvejRfQ0t5R2Y2OXZhY2RqRdIB8gFBVV95cUxPaF9VWXlUaWJ2T2FDWVVYb05aNlJFQ0NfTVU2VDNJZ1JqcHlac2ZjRGhnTloyXzFVMkRQUWlJVXRWa19SUEktS3dVUGFKQ3BYS2lHQ09sLXRGVHZCRWJ2NmJBRHpQdXpiWEFoOW03anBEODN1aEw0Z1lweWc2aWQzUzBlbU15cmJYS09tN3dsdi1seC1GcEcybTNLTldkRGFoWlVtY0JoYXJwTTQ5N3dQWkk1dF9HaXJDNGJOQUZNU3YtT2JrTnVhcEFDSlVnTThjTXVVWVRMUFRWeHdla25Fd0d6cWdzMUl5YXBuZEU5cXlpUQ?oc=5",
-   "fonte": "g1"
-  },
-  {
-   "area": "transito",
-   "data": "2026-12-23",
-   "titulo": "Frota escolar de Milagres tem 100% de aprovação em vistoria do Detran-CE",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZVRmV3hNd0RPcmdSZ29CTktOclZKWlNiRHlMT3A2ZTUwcUg2enNjaG5iM2FlMEdiZG1fa29MaWNqdzQtcHRxYWxDaTlfS2x6MGhvdWxYa2EzbEdZWTVUSjBOVnhCQ1R0dEgxWWxXMTF2bXpTN2c3cUx6MDFCYy1SMFpwMnJBYTFXS0FaNXhMTGFIcWlPLXdjbzNn?oc=5",
-   "fonte": "Governo Municipal de Milagres"
-  },
-  {
-   "area": "previdenciario",
-   "data": "2026-12-24",
-   "titulo": "Novos impostos, aposentadoria e MEI: as mudanças que entram em vigor em 2027",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTnFUbWZ2OVp4QkI3cGNSeFpzRTZoRjB5eUtYckxCZWgyRE5WWE5Ga1huR29GYWFaTzJud3NOWEVZdGk1VmppV0FFNE8wS1kwRWJDc3B5WDRrRUxMR0ZNQ0Q2ZUg0dmRRZHlTNHRNUjhQRnFwczhZbUZkSXIxVjlHazlySlMyQ0M4VURFRG0zSkpYNnF6MEtSVk80cm9rSmFuV3c?oc=5",
-   "fonte": "Exame"
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkRfTExVVWU0UWFMOHcyWTFvZ0lBOFFRWG5HUUpGMXhCVWVNTWg4MlJkVGZhNFlfSHYwMHNuVmk1QUhSN2lwZ2FPOVFsRmRadndkY09GU1VwVTFRUE9fMTB6WWpid3JhVzIyMnItS25Hc0tDS2lET0RFX3JLLUg0bXRKazB0U1dQVFk5d2pydGw3cVRYNFBsaDBNejB1YnB2NXNiS3BfcU8xcUhHOG0wRHROaU5UZU5Wa0tPU3ByamZlQQ?oc=5",
+   "fonte": "Metrópoles"
   }
  ]
 }
