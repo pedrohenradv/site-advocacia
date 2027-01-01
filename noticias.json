@@ -1,6 +1,30 @@
 {
- "atualizado_em": "2026-12-31",
+ "atualizado_em": "2027-01-01",
  "itens": [
+  {
+   "area": "bancario",
+   "data": "2027-01-01",
+   "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQlRXQjF1NmlRdUlHbk42QUpXNW5NQlptMjBBQkU1NXhfSkM0c0FCU0k4RWFFejVKY1VoN1pWMXI1b3BUbWtGTVczcUNSSkRiQUE0dzRFZW5UbGl4b0ZZVnF2cXFTdHhpUzR0WUJ3TGo4ZXVITExWRXVJXy1QSS1KbEs3V2FrcmpJLUVTX054allPd2x3RUdNbWc0ZEhWeDRYSzAzRUZmbFdjZ2huU1FNY1ZLbw?oc=5",
+   "fonte": "Agência Brasil"
+  },
+  {
+   "area": "criminal",
+   "data": "2027-01-01",
+   "titulo": "TJ-SP absolve mulher condenada por guardar cartucho avulso sem arma",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMV9faXMzMDg2eXdYbVhhTThtaXFiSnFicVFzdDJwcks4ZjVsUzEyeGw0ODdZdlhZcWdsYl9GeHlKT1VVeTJqLUZuSERraTV6Tk53eE1HZ1FObEluTThpMFJDM1otS0djUnYzcjI5UTRQWk04eHZlLXBYemRxanl3aVgwNDNVaEVJOXpUR0Vpb0hTaXN6X3pUS1RuaEd4TWV5bU5UVg?oc=5",
+   "fonte": "Consultor Jurídico"
+  },
+  {
+   "area": "trabalhista",
+   "data": "2027-01-01",
+   "titulo": "Crescem ações sobre insalubridade e saúde do trabalhador na Justiça do Trabalho",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPejJOMlJxeWJNMlJLUC1fQnc5MEFrbmthZkpDNG9sckV0eXhRdkgyMVpxdHVfWkJLeGFMSzRQSmNMVHhhc250SWdYb1BlbUxlLXJZU2M5ZDlEUXBlWDVJUWJaVE0xaGZRR19aVXRWU3ZUemtfQmFWR3A1Rkd4aGlGaHRRdjZzWXo5bnlTR3g4bTA5YnVCZ0tULWJwekNhazZYcmVQNmYyX0RWU21aMWVFa2xpbUU?oc=5",
+   "fonte": "Consultor Jurídico"
+  },
   {
    "area": "bancario",
    "data": "2026-12-30",
@@ -8,6 +32,94 @@
    "resumo": "",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0JGM05rRUhqZklqWS02OUNNbkdqc0JOekdKSy1Od2RNSi1LOFVHX01xRENLX3ZpNUJfNHhxNS1WZEhZRHJtLVBFOEt2a2ZTSDlJZlZDdm1CNTB5Vl9zVEZuUDVDMWlud0dwV0lRMkZwU2c5cDV6TkMyWXFYSDJ3bnFrcWtCQUVFRFVCcktYenVmWUxfdzZrT29WMmRiWmNLZWNrYUdtaG0zNWplMU9rQ1RWczBCN0N5bU9tOW1TT3XSAc8BQVVfeXFMT3kzRnNLazhXbjFpNENMZGxPcFZoRTRWd3liRmk5MGVhc3lDMzJrUnRaai1ON1JTeHpyaUVaRS1naGNBTVhYdEgwU3dDVFNCMUlrLUR2SHZVQ3JWd0lXcTExRzFwVTdyZXVYQ25tSlljd2ZIX0Y3WDUzZXFlLU4wdWVjVk83UnNnbUhfYkxqbXo0S1VlMDgwS09SaVFNQnBDOHZ6TGxpb2hOWG5JN0lRYzdYdXJEQ0prWi1haXdDZ1ZnamF5Y1NIeWNSN1psV3RZ?oc=5",
    "fonte": "g1"
+  },
+  {
+   "area": "civel",
+   "data": "2027-01-01",
+   "titulo": "Dono de imóvel paga multa se desistir de aluguel depois da assinatura",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmUwZ0NZMFdrX2RoZHdwZ3lqeTdENVRrS21WNDVZN3k2ZkZzakY3Q0FveHh1Vk1hTWlTbmxybFdFRkZLZWNQMFJQZDdRNzNwUm5QVjFvM3llLTZwcGpWZWxXeng2NUZ0UVl6SEtWM3BlMWUwNVJXRlFpOUhhcFRrek1Ld0QyR2d5ampqR2xocHhyazF1SUtyVm8yTVF0Qm9zM196M0FLTmk?oc=5",
+   "fonte": "Consultor Jurídico"
+  },
+  {
+   "area": "transito",
+   "data": "2027-01-01",
+   "titulo": "Notificações de multas passam a ser digitais a partir desta sexta",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaEtyT1VYTzRyRnEzQVp3bm1BLXFQSjZFTmFuazBlY2xXUlZ4blI0N0hFV3ZyOTRXV0dqMFlyek1zaWdZTU11VGptaGJlVEY5Z2QzNF9Ka2toRmxTNXFsakpsMllBMmMycnZuM3NUcTE2cDJkeVZCRVBMZ0VvVDVBOXF4eFc2dE1wTUpRSWlTVUlwNVM3dmhKNzJVVVkzcHU4cjdGcDRXVGxOUUZ3d3g1cm1sRS0tRVU?oc=5",
+   "fonte": "Agência Brasil"
+  },
+  {
+   "area": "previdenciario",
+   "data": "2027-01-01",
+   "titulo": "Investigações sobre Master e desvios no INSS devem avançar em 2027",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXlvWUcxWkpBM3lVXzlDMlgzU0lzaG5JT0d4b3kzSzc3elB3S3YtbWozRG9rWmlwNVNjb2xRX1RwTk1jbTNCTFF3cXJKaGVOY1NfcWs5LUNXdlN2RTdXeUF2WU90MExxbjJnRGpNMm1ITHVMZW42VzdfMlRHa2lHU09CSXQ4SkFQRW1xMDB0T2tpQkFWcmV0eHUyODZ3b2dLZS1SSzc2QmFTX2NQRmc?oc=5",
+   "fonte": "Poder360"
+  },
+  {
+   "area": "bancario",
+   "data": "2026-12-30",
+   "titulo": "Josmar Jozino: Policial penal cai no golpe do cartão de banco e perde R$ 5.400 em SP",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRUFXUW0wMG03MUphOE1PbEJlQ01QdVY3ekxiYmlFcFcwVE85NU56a2FzVlZFMXE5RUx2RmJFZjc2cHZ4NEttR2xxOGtaVlpmbGgzaVAtZVVtZzRjancxdDctQllGWjZUME50cW85ZUZQYlJXZUsxVzFHdXpLQW9ocXpGOWEtdXF6d3lVMUM4MXNSWkNoamlCUTZSVTZtWGtwdTJuRy1pRVYzX25hYUppUVhBRUNxakNpY1BQYl9IZE4wSTVITXVxVXNqYkRRV0E?oc=5",
+   "fonte": "UOL Notícias"
+  },
+  {
+   "area": "criminal",
+   "data": "2026-12-31",
+   "titulo": "Justiça decreta prisão preventiva de cinco investigados no caso do segurança morto em invasão a casa em Monte Azul Paulista, SP",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZC0tUDVZbDkwSmFWaTZLMWFoZHZDQjRIRkNsM2hzdHdITF9DMEd0REcyLVYwYWdiV01UUjhZT0pPS3Foam9UYkpjTkVNM2pfdXFWSl9aOWxBaEV4REIyd3lsM3dXVF9XUW9GZ0FKY0NrUk5wd3BFZUJjMVJDWUlPSjYwaGgxRnhKdmhzT3diNGUzT09EZUJqLWlfT1ctM1lWVHhWTm1TTzZHM2o3TTlwZnd5MjFpUGRaaG1vU2praWxDNUJ1YVFPSW1HRDlMemktYXltcElXVHd1QlFPX0t3OU1vbm5FeXhNR29ud0dqdHpOZGpSQmpYYnZIa0NWWlF4S251bjJ6T0xVdnZkaVhqczh2bXN2VktaYjFOek8wVUFLdlXSAbICQVVfeXFMUGVtZGM1XzV5M1hjZlBrTjF3OHYzb2V1U2VvbUJ4XzMza0ZKTkdaN08tSXNsaUZ5eE9FWmZ2d0lCU01oS0dqaGpPdGMwUWNFT3JNM1p6UzVOWmNfOGE0UC15UXBINzJITUJ3UFdIR3ZYaUpma1RKLS1aLVRsSXBydnk2VUpxZUVJekxCXzE3OExTTUVndGEzVldWWUVKWkFoRVNUbldOQU9FNnFSc25UcVo3bXVfRkwxcDRyMldtbDJBRjJPNzFfdVNFbU1VNjVSUnlLT2l4UHRIaTdkLTcybDZiZU41SXFlZmdPcm1ZV2o5d2QyNF9RdlpxN3FyTDZFU042blVLellZc2NkZ1lLaURiQ0ozbFVWeF81WWZrWHliU19Fd3JSZmZpWEVnQy14S0Fn?oc=5",
+   "fonte": "g1"
+  },
+  {
+   "area": "trabalhista",
+   "data": "2027-01-01",
+   "titulo": "TST aumenta indenização a auxiliar de cozinha por condições precárias de trabalho",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRDFOQ29WbjZxc3Bpbl9UTmkyc2JlcDBsamt5dF9kSm5OMjR2TFA4Y085ZmVRRFF5WnVsTGdOVUxic2ZSNll1QU0tUjZJam9taUJWUkpKVE5meHB5UnhQbXFvRWRMSTIzeU9XeTFOOVIxNkVHTlFoVDVPM2Q0SWQ4Mm1mVWlLc1Q0bms1MnBGczdqMjVySzAtT01YaEVicE11cEs5UHFMbGJicU43M0pScmVR?oc=5",
+   "fonte": "Migalhas"
+  },
+  {
+   "area": "bancario",
+   "data": "2026-12-29",
+   "titulo": "Lei Antifacção pressiona bancos a aprimorar fiscalização das contas",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWV2Z1RVVV9idTdUZ2tzSkprd3BOWVQydWM4NzZDc1R1LWgtTzFNSThSS211cEd1SmphN2g0NkF6ZHNkRklUWVhMdlp6aGRLbjBCWURsbUhuRm9BQXVRbld4TWpIX1ZxdmJoSW55NU9yNmN6QVhoaUdveFNqOUt5MWh3aGxkbzdGS2ZhellHYTQ1b1hwN042cC13THU0MjJnak5yVg?oc=5",
+   "fonte": "Consultor Jurídico"
+  },
+  {
+   "area": "civel",
+   "data": "2027-01-01",
+   "titulo": "TJ-SP condena empresa por pulverizar agrotóxico em lavoura vizinha",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb0wtRDZCVlZlM1dxQzZqX0dndldmaHdOVEcwZUtEYnlSNXN3R0JXWW9xRE8wU3lQRE5LeGwzN3gxcHdrRTBjbEx2ZWdGOHEyR1RycUVBd2dqd2h4SURwNHV4V1NzNU5OUWszZnJYeWRJVnBpbm1ib3RMUWVfMGhpdzF0LS12eVZxdWVnYXNScVhuVlNRcUgzSmIzM2dMRlh1OS1B?oc=5",
+   "fonte": "Consultor Jurídico"
+  },
+  {
+   "area": "transito",
+   "data": "2026-12-31",
+   "titulo": "Multas de trânsito serão notificadas pelo celular a partir de 2027; veja o que muda",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2tqSGtOQlZmdVM3Y041UTM1ekx5ZzlxRWlrOEVRNWROb2w4eXNRVG5xUVBwOTg2SlRZNUxXRzBPQm5ESHVOQTUtTk5vZ0lvOEhaSDBLckJCMjd2LTJRZVoyQXZrN1FMZnhvX2VwMlotenhDMlRQaEVVVjQtTFJsanE4dTZyZw?oc=5",
+   "fonte": "Motor1.com Brasil"
+  },
+  {
+   "area": "previdenciario",
+   "data": "2027-01-01",
+   "titulo": "Novas regras para MEI e aposentadoria entram em vigor nesta sexta-feira (01)",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWDJqeGVDc1d5Zng2Sm5uUUk4TkpNS1lCTkRSTHpRc2pOZ3pyQUJuUnV3RUNmeW0wOXp1b3RYRnIwaFYxaFE1bk9hdmpIWUhRQ0N4elA3RkJTOW1hdExWTElKRUs2NzlMZ194eUJtMndBc2w2RFpxRTg4b1FCX3A0elAtUzdudTNqQkRLcVNrVXcxVjBDNnhPdy1OYzdIakxLUV94cUE0M2JQUmh6N1JyVUw3bi0yTUlTQ1lxNEFFLVN6Sk9MbUZPQXpvS2hWSU1qeXM3bVVlQWlTSFI5dGlv0gHuAUFVX3lxTE9WMnFtbFlsRHVDcUt3QTRyN09zM2ZtNUZBQ053Z0hKaW5wZWdUUEVuYkFIX1Z0OGthZHctSWlPUk5VUGI3cVpieDJzdGNCUkl4Mi1aRGR3MFpPcEV2ZkxZdTFWMFktTjU0cDRGVHF6MFhodVRkOUNrUWQwVEZSTEdZRmFMNUlWeG82YXhval82djFKb2RSOTVuYko1NFBOcmplcUxraEQ4X09NdFU5QldQNDF5M2F4Ylc2VXJjZDl6aXM5QVJqcWNubGoxeGFlMnJwMFdOeS04NDBLRTl4UVRFYl9aWENuSEMwMmo4MlE?oc=5",
+   "fonte": "g1"
+  },
+  {
+   "area": "bancario",
+   "data": "2026-12-29",
+   "titulo": "O juiz no banco dos réus: Collina enfrenta críticas de ex-jogadores e defende o VAR",
+   "resumo": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRlF5T2prRzRheXpsMmFIcFZjVWtPZjFlWk1MaGNRTk12N21QSlMzWUpSVzhlRzRFNWxtMU9PcFpDVEZIemFHVUE4Mm5UbFZjQ3BGZHl4N3ozWE41RzEwckJUUEZDR1hUZ3hkRXk5U0NJNjY4X3VpR2haWnZ6X0NKVXJBUjNTRV81b3duS0tCMUFoUldJUkRscEJaRjFKR0dZd2JvdUU4R2lhUjVYRFA3VEpzaWN0OHBPMDBCV2QydmgxQk9fUkxhek9pS2UyNmw3anRoTWxQUW_SAecBQVVfeXFMTmZjZWpCdkNtdWdIdmJ2TVJFeXFjVFJlcXNwMDZXaDlVeG5yNU1KWF8wekd5N1diOFR6eEY1MmdwdnJ6dVAyM0Z5bTVPSS1PRWxKYW9USXVjc0gzOG1lSnhDQlRpVW9IRXU4dmRRRVVBdU8tMUlHWktaVjhOZGs0OU9IancyRUhnRlc2b01oTkxibHdrTzA0RkNNMFFhT21Qb0tuY3FKdEtBZVBqRzhfVmJibk1yT3VGS2tTQ2lRRzBZOXVzcV9QSUtSeFhza3lQdkpYc2V0WHV0UlFiNXZYaTBsdzFvbDZr?oc=5",
+   "fonte": "O GLOBO"
   },
   {
    "area": "criminal",
@@ -19,75 +131,11 @@
   },
   {
    "area": "trabalhista",
-   "data": "2026-12-31",
-   "titulo": "TST afasta estabilidade pré-aposentadoria após dispensa de bancário",
+   "data": "2027-01-01",
+   "titulo": "Saque-aniversário FGTS janeiro: veja calendário e quem pode sacar",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFhHaVVlRWlBZDZLb3VSN1NMYVdDejZYaDlMeDFOb3ByMHJsbGVtemFEc2dDM3ZsTU5NckFqbHVzX3lwbHdlSUNucF9hd2hCQWVGc3UxbUFXTTAwT25TQWQ0VHQyUTRSYmdJWmNDZF9ST3VoN3BHQnN3cHdtTGtJdDFmWDFLbVRnbkZjZnBqR3BFSDZydWdhVEJWRVF1ZUVPc280eFl2LUZSS2h4NUxz?oc=5",
-   "fonte": "Migalhas"
-  },
-  {
-   "area": "bancario",
-   "data": "2026-12-30",
-   "titulo": "Josmar Jozino: Policial penal cai no golpe do cartão de banco e perde R$ 5.400 em SP",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRUFXUW0wMG03MUphOE1PbEJlQ01QdVY3ekxiYmlFcFcwVE85NU56a2FzVlZFMXE5RUx2RmJFZjc2cHZ4NEttR2xxOGtaVlpmbGgzaVAtZVVtZzRjancxdDctQllGWjZUME50cW85ZUZQYlJXZUsxVzFHdXpLQW9ocXpGOWEtdXF6d3lVMUM4MXNSWkNoamlCUTZSVTZtWGtwdTJuRy1pRVYzX25hYUppUVhBRUNxakNpY1BQYl9IZE4wSTVITXVxVXNqYkRRV0E?oc=5",
-   "fonte": "UOL Notícias"
-  },
-  {
-   "area": "civel",
-   "data": "2026-12-31",
-   "titulo": "TJSP condena Booking e Gol por viagem com trecho inexistente para Fernando de Noronha perto do Réveillon",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUE9IWXVnWVhxM2lFZDlFQ3lUQUg1djZOVVVTaVpuNXdyZzRqbk1WSTRDM2E4bmhiZFdmbWV3ZndEZU1mT0hJSE1MbHMxdWpPbktNYXRaaFRXV2lqejNSR1lGNkRvdUU3cDF0VU1ZdTBLODZocFEzNGM2b21ub2p2OTZNMWxpMVpPbEpnWXBxSXM3V1JEeUdaTzFqZ3lJeXN4WFZIQmVBSUhpNlJOb0ZXSVV1ejNQdEM3bmJEby1CMDNJTXRZS3ZSNkVpRjBVOW8?oc=5",
-   "fonte": "JOTA"
-  },
-  {
-   "area": "transito",
-   "data": "2026-12-31",
-   "titulo": "Provas teóricas da CNH poderão ser feitas em autoescolas da Bahia; entenda o que muda",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORld6bHdELXZyNUxrc092X0VJNHNEbjZhcG9GbnNHaTh3UERtT1BmMWhLZC1MOHJWZ0FESjZTMm9hMDQ3c1JvNU5jTGRiODNoejFaSkotTTFHTGxtNlI3d3h5R3ZDSjBJV1ozcl81WWg1cTFVek81dTJyZjdlWWZ6c2diejNUeGt3M0tEMy1CbUE2Mzl6cGxldmktekFObWxLb1h5WlhfU3BNN0lPSFdnd1VDSktQWlJ0R3BlM9IBywFBVV95cUxQa2lRSG5SRzR0a0EwazBCcW1hZkpZN19PNVFScjFXSUdLWFFRcnY5eGM3b0pveTVSanB5N3huT1JicTZ5MUdxUHFWbTlqMTlhSjl5aGdYUnBKRU5GTzFIbVpYaFA4eXJtNHZuZmhtSWduTUdfNzdLUGh0YzgybjRWVGZOQThpYl9DOG40LTBoSlpXSlJVSkxOSWdHN0I4VEdEc3hyR2lsclpLdDEwR1hMMnJjdGV1blliUldZdEZYejh0Y3VQTGZjWXpnbw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX25tb3k1ZmFDa0loNF9BVkNVTVhiaUJHdUVZUHNsd1FQOS0zQTVmNldQaTg1SFEzdWlHSExtWHRwdXlkYWIzSXRSYnJUaXdSb2RtN3pqRVRwVFdQVzVHUDQ4cDMyZ21KdU5VUWZ0ZmFZMXpRVjJEdGZqbUZBbVAzb3ZrVVczSGw4V01wZkUwY3RfZVVKYloxOHl2VGhBbTZ1b2x3bXJCdTJHamdpaUNRc096RkJDZ0doMno40gHKAUFVX3lxTE1BdnJOaUVGTy1LbVpNNDlDTFRvRUxGMkwyTGVwQVl4RUdoekhnT1N4TnNodTA0dUZoQ1FwR1M0NzdsdFVIaTJvcFlUSndTcUJTcGhEX0Q3UktWRXJ6MVVELWNEajRsVFRTU1NTWGYwUjRnOHdGVFFQd0lOLTRuRGhJTU9aUnVudzI4T1ZveDNsYnlEZUM0OXZ4Q3k5Vzd1NFJjVXNaMlR4anM3U1FHTmVfbUc3UkxoM2JlRTVVMnVLOU5jSG5iTWVVdkE?oc=5",
    "fonte": "g1"
-  },
-  {
-   "area": "previdenciario",
-   "data": "2026-12-31",
-   "titulo": "MPS e INSS realizam mais de 419 mil atendimentos em mutirões em 2026",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVQxVGk3UWtoYnNKeU9xbG9kQ04ySzdZcDk0clhFWjd4NGNiMlBkYlllUXNfLWl0aU9rVk1nbllwQVNBeWdNcExVSzhkQ0NqRnJQeFdYSTctWmN6ai11RWdCeWp3YmszUXJCZC1YMWY1WHhqTzRNM19yVmV5anFBTmJJVEFmejBBV3pRampJN1dMRWJaQVlxeGhVVDhMVEMyTzBtWVA4dlBYT0k?oc=5",
-   "fonte": "Governo Federal"
-  },
-  {
-   "area": "bancario",
-   "data": "2026-12-29",
-   "titulo": "Lei Antifacção pressiona bancos a aprimorar fiscalização das contas",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWV2Z1RVVV9idTdUZ2tzSkprd3BOWVQydWM4NzZDc1R1LWgtTzFNSThSS211cEd1SmphN2g0NkF6ZHNkRklUWVhMdlp6aGRLbjBCWURsbUhuRm9BQXVRbld4TWpIX1ZxdmJoSW55NU9yNmN6QVhoaUdveFNqOUt5MWh3aGxkbzdGS2ZhellHYTQ1b1hwN042cC13THU0MjJnak5yVg?oc=5",
-   "fonte": "Consultor Jurídico"
-  },
-  {
-   "area": "criminal",
-   "data": "2026-12-31",
-   "titulo": "Nem prisão, nem salvo-conduto: STF rejeita HC em favor de Putin",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVkweUdPZmlCNkZBdzFfdE1NWEdZN2ZDTEtFRGFyU0FSNTBhdHZJNUhnckxIcGNiMUJITHdYNFV2dUZZSHZCMXlfZmh5LWZ1cWJONXNaMGtDNmpQNXFEUGR5Q2tkektycTNmVnJxUHNSdWhUTFVpUGdPdUtkQk5YRk9nWllLdUU2djRtZk1JaGVpN0NmUk5hTlFGY0FMT0VtZkgwSXVfaw?oc=5",
-   "fonte": "Migalhas"
-  },
-  {
-   "area": "trabalhista",
-   "data": "2026-12-31",
-   "titulo": "Quando será o quinto dia útil de janeiro de 2027? Veja data para pagamentos dos salários",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSmhUZklWeXFISWZSNDlDTkM4VVZ3VklVbzExS0JTNG1rSzFyLXdZVk9ZcDl1eUx6dnlYbW9ZNWNHSWY3UkZWNWVyQkE3WkRJMWxyeFYyVk5VaDJ5R2V6R1NUUjFuenMwUm15ckNEejlLZE9KdkRqZWM5ZWp4eEluTFhBU1RlNUszRHFEcVBLY3RTaGl0Q3Vjay1qRG85cllfTURQUzBUODBIejJVSTBWTDNHU1JSWTBKSW85YmlHczFsSW1oSDhoSjN6eWNmR1E1LVdSRExEV2xXTDlveUxKZzhTVVdtQ1hJ0gH3AUFVX3lxTE9sOTdLbkxEdUEtdmRQV01ZczJzNS1oaWtzbFRxTkxzUFRMRjEwSU00WWJic3RPOUx0aV96MkJSYlF3Vm1SR2hpdG9zWEpDU2tMTGdrZjlpV2tlWXVfRWJCQ0ZiU044LTJUbl9WSnlqLXJBWVZLU2RXa18zNVQ3YTNWTWNDNWlsS0NBcHo4R1lWdHhhdnNPSnp3anhId0lPbGl6N1VUSFJEcExDeEphQWh3V0NMbmo5aHZLbTVpM2U2UmpxYkVvMVptel91MHBDdkVYUTAxSXI5ZFlNaW1jdmVZT3BwZHZrQnZIc1hCeGFaamdjRk5qY3c?oc=5",
-   "fonte": "g1"
-  },
-  {
-   "area": "bancario",
-   "data": "2026-12-29",
-   "titulo": "O juiz no banco dos réus: Collina enfrenta críticas de ex-jogadores e defende o VAR",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRlF5T2prRzRheXpsMmFIcFZjVWtPZjFlWk1MaGNRTk12N21QSlMzWUpSVzhlRzRFNWxtMU9PcFpDVEZIemFHVUE4Mm5UbFZjQ3BGZHl4N3ozWE41RzEwckJUUEZDR1hUZ3hkRXk5U0NJNjY4X3VpR2haWnZ6X0NKVXJBUjNTRV81b3duS0tCMUFoUldJUkRscEJaRjFKR0dZd2JvdUU4R2lhUjVYRFA3VEpzaWN0OHBPMDBCV2QydmgxQk9fUkxhek9pS2UyNmw3anRoTWxQUW_SAecBQVVfeXFMTmZjZWpCdkNtdWdIdmJ2TVJFeXFjVFJlcXNwMDZXaDlVeG5yNU1KWF8wekd5N1diOFR6eEY1MmdwdnJ6dVAyM0Z5bTVPSS1PRWxKYW9USXVjc0gzOG1lSnhDQlRpVW9IRXU4dmRRRVVBdU8tMUlHWktaVjhOZGs0OU9IancyRUhnRlc2b01oTkxibHdrTzA0RkNNMFFhT21Qb0tuY3FKdEtBZVBqRzhfVmJibk1yT3VGS2tTQ2lRRzBZOXVzcV9QSUtSeFhza3lQdkpYc2V0WHV0UlFiNXZYaTBsdzFvbDZr?oc=5",
-   "fonte": "O GLOBO"
   },
   {
    "area": "civel",
@@ -100,42 +148,34 @@
   {
    "area": "transito",
    "data": "2026-12-31",
-   "titulo": "Prazo para usar CNH e título de eleitor para pedir benefícios do INSS é ampliado até final de junho de 2027",
+   "titulo": "Morre no hospital motorista de carro atingido na BR-376; condutor que provocou acidente estava com CNH cassada e com suspeita de embriaguez",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQUxPUVhJUWtDenlVMTRySHBRMUE2TTJhSGJfdUMtRVRzdU0tNE5hbU12U0RNVkJHY0hWelJ2YlVoV3VwOEZZcVNZZmFzM3I4WmQwRnlXS2RMSVV1MjZVYjVZYXRiRjZkcDV2UWVUdk1YZFhIMFNhMk94RDdGaFR3aGtBWXZNWHRZUVRmajZvcW1ST1VsVTNsWHpWZVd6bWxIUkp5c1JJa0g5cHJDLUtWampSbW90a3pTRVFsa3JJZHpoaU5GaFJWa3pBRmZRQVpuSWJ4ZVkyNkFaQjV0Mmdr?oc=5",
-   "fonte": "Governo Federal"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHBTNXl2V0dQWXFCQURBTW9XeG5iUzdCN1lEOWVMbGU2ME9GUjBLYW9IRE93WTVjWE5VS1lTWlV6cHNFaEN1cXpuVl9XUlJfX0JRLVoxWkFFS2FXVTZUOXlGakxkMXpWNS1jNk5YaGxXTlZqX2N4Vy1ybExBY19PbWdiYmrSAZMBQVVfeXFMTVJKUmU5YmdTSXpCRF9raDRkcGJLdk1maU1jMTFLczJvUUR6UnNrY2ZWQU1kQmxoOUhNWDZLMTg2VHRLdDZyMDJFMUxiVFBhUUM3Z1lTUWN3b1FhWC1TQklwckNhWHdXaDFvMmo4Z2xzRHNGZThZa094OFBnQi1Zd3FvaWU2X1Z6QWpLWFFYNWw5TDRN?oc=5",
+   "fonte": "g1"
   },
   {
    "area": "previdenciario",
-   "data": "2026-12-31",
-   "titulo": "Bolsa Família e BPC: governo prorroga até junho de 2027 prazo para cadastro de biometria",
+   "data": "2027-01-01",
+   "titulo": "INSS endurece regras de transição e pode adiar pedidos de aposentadoria",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQak9wOUNEYUVPZXlrSWsyS1lwX3Z2X1NnUGVYTVdiWXpHOElfaUg5OUo1NXRaWmRuczhDenVKWnFsM251RF8ybl9LY3RaTlVSdDNXT1Z6NWtsUGFveGw3ckNVOXFNRGZvTzRvajNVN0ZOUm1FYThVcURRWDdUdmFtaFVmWTFYb3JSVVdVQVZhd0hsb215NVNqTHExUkJFTkJsZS1qTldKWWt5VkZ4VjhrYm9LWEt1RHpYOEtyb2pwQlRuY2ZST1BDUHdzWUE1QVJrVVZzeEljdmjSAecBQVVfeXFMUDdlZUJ3NlQ5MmFFX0pzX0RYZzRvLVo5eTcyRUZlVWFKRmRuVHd2ZTIwS2xDeDJJWlpyektjazlBZGF6amhjckJPS1p2UWR6ckZxaTg5cDFlX1lpdHkwakpsWDZTMHltVTRaZXR5bTAyLU9uUVRiVGxIelJTVEhKeEhGNm1Pb0pudFVrVk9SQkFYc2hVZzUydFVVU2xOQWN4VnlwMlRILTJKaG5SelhOWjA5Y255YWppVk53N3dIR0tsZmZVT3dhMTdVZl9ZMkZsbnM5dEkxTldncDlrdjQ0N0tsZVIyUjhj?oc=5",
-   "fonte": "Valor Econômico"
-  },
-  {
-   "area": "bancario",
-   "data": "2026-12-29",
-   "titulo": "O Banco Central definiu novas regras para a oferta de empréstimos em pagamento pix.",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONmc3dzloZEdBM3VKWjh0OFBPRXkyV3ZIUm9ObHY1b0thcnBlWHpjSFlNWHQ5RURnSjZxeFZxNmxfNDcyTkNVOTlnakJyRHZiOWxhaV8yQVIyaW1EMmFzRVR1X0pNVXVzOWcyRnk2UXgxUk1nbEVERlR0dUNndUt3bDlGQ0d4dW9FYldDV2NQYmpBbHlEWTZEODF3WVFwZG9MUmctdlhlZUFpamkyTEdmUXZPbzY1SDlfVUFZSGs4VXlnNy1QTGtuYVlrWU5rbEJlMkVZY19xV25lTFB2RGpEZmNR0gHwAUFVX3lxTE5DMjFCcURXNFQ0NkkyU2xOdFRhRVYxV2JpRlBtN0E3RlNYVkZ1LUNZbmYzeXFqcjZfWGRyR1VwOGtza3RGSWcwT0UwTjRlUGN5bFBST1o0ODhDUHZrUjhUMzNoTkJHNWFVb3BvMkdYZGx2ZmdsRXd1SjVCTUkwa19wMXY0S0NWb1FrQmdSckpGeVJqSmZDdlRFOWpjNlZIN0VvZW40M0hMREdFNUs5X3lGR1lYNHd4cWFpU0pkemQ5bjVPNVRXZHZYRVdmb1A4ME1aVzgtdHlxLWpjTFVub0xGUUk3bGY2SjF0VUZ1SThkRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSE5LZE9FSUpTSl9ObVUwdE1NbTd5Ukpld2hwbm1wTGFWeGlncVRpR2IzQk01NjNOWmU4d28zTjM5VzhWZmJSTDdiek5JSWNRSElRSUVhcmIzVjVCOVhrXzg0c2FlZnJOakFnUXFIRFR6dUpQUDdFd3hSS3FjT052WkFfeXJWRWJvUUJ4ejBkTTlLSXVXd1JFZHF5NEVJQ0JzRi1IZE5xVDYxeElXV1RoakxUdnJSTVpuajRhanp2QWZuNEhwS1dNQlEyRjhYdnM1Rk1CeDFFbTAwTUnSAeoBQVVfeXFMUFN3bEtOdVNLWUxObF9FaUJTVkt5eGtYLVZWeUdZbnFxakdSdFZiU2hFLWxVbVV5RFRQV1NkQWRkclNCZnRBMlYyZ2RIdWgweGdURDVHTUF6c0lGWUF6ZmR3OTY4cDd2ZXpzTVhYQ0FuN1otNDgwb0dEV0UweDg5WEhidEw0NnY4Qk1ndktGNWVEYVFJXzU3R05zQ18yWTFNNGoxX1lXanNsTHNuX29IWHY4a1hYVDhUUEZ6NG9yZE52czlSMW1zM3BPQUFmdXkxcU5qMEROZ2Q4ZTRsNmhBbC1aNGI5WWtTQVRn?oc=5",
    "fonte": "g1"
   },
   {
    "area": "criminal",
    "data": "2026-12-31",
-   "titulo": "Sustentação oral em Habeas Corpus: entre a ampliação das garantias e a realidade da prestação jurisdicional",
+   "titulo": "Nem prisão, nem salvo-conduto: STF rejeita HC em favor de Putin",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONVhyV2dWRDlKZE1TOXZROE5ILXBGTGE2VmRabzM3RWxNYS0xVHpndm53U05SaGJoTjRGSUFhMk14U3F6bmx1ejlEblBmVUhOXzhXTWVMa2NXYWg5RWp0N1dSRTFXTTZQZFNuR0xyQ3R2dHMxYW42SkZ6Y01UNjNfSVRpVFluNG8wSG81UnJYbVlhSzFjVmg5WlNvaGdUSzEyVEdrcFVieXpzS1dpeG4wVUdRUFUwNERkLTd4dmRmZHN2Z004akR5RjFtR2JzdV8tTGNtZVlJcFg?oc=5",
-   "fonte": "Consultor Jurídico"
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVkweUdPZmlCNkZBdzFfdE1NWEdZN2ZDTEtFRGFyU0FSNTBhdHZJNUhnckxIcGNiMUJITHdYNFV2dUZZSHZCMXlfZmh5LWZ1cWJONXNaMGtDNmpQNXFEUGR5Q2tkektycTNmVnJxUHNSdWhUTFVpUGdPdUtkQk5YRk9nWllLdUU2djRtZk1JaGVpN0NmUk5hTlFGY0FMT0VtZkgwSXVfaw?oc=5",
+   "fonte": "Migalhas"
   },
   {
    "area": "trabalhista",
-   "data": "2026-12-30",
-   "titulo": "Justiça do Trabalho garante dois dias de descanso semanal a trabalhadores de supermercado em Canaã dos Carajás, no PA",
+   "data": "2026-12-31",
+   "titulo": "TST nega pedido de empresas para suspender assembleia dos aeronautas sobre normas da Anac",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUE52cllDUW9lb21adlNmTjY3QkF5MEJsQ0J1N1F6ZFh6M0FGd2hVY29WeFh3TWkteE04SjNOeXdsSzZ5ak93cG9iMHZJYkFjT3N3Q2RhajZqMTF4XzBIT0FLZllZbXA1X2otclBfSFN1UVRQX0pjYXRHblkySDdaSWRkQ1VjR3ZVS1V3bHVVRnc3UkROLTVXV3JRVzdFQy1tRG9kbWs5eDl0cWlGNy1IZ3Q5OWtUQlpoLVAyeUN4MDZSSVVpQzBZYlhRa1NtazJFRFAwQm1tMnlUeWszeGxDMk5sTUh6LTQ?oc=5",
-   "fonte": "TRT8"
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUtnZ2pUaHF4dG1zTFZ6MmEzTGwtNzhsUHl0QVd5RnBseVlycTlTRHhSYVgwRDFHQ3ZSeVlvdDFmNUdBRTZxSnV3NTdMOVZmeTJGSzctbm80OEhSM1NLX19CbU9Edi1YNS1WVW1FZ1Z0bGtlRmlqN1RqVVRFb2dBcXZELXZxQktwZXVKQUFzM04tMWM4WWcwMnVFUjNpX2g2NVRIVnZUVkk0UmszNzRPSVdoREg?oc=5",
+   "fonte": "TST"
   },
   {
    "area": "civel",
@@ -148,98 +188,58 @@
   {
    "area": "transito",
    "data": "2026-12-31",
-   "titulo": "Homem bêbado e com CNH cassada é preso após provocar acidente grave no Paraná",
+   "titulo": "Frota de veículos elétricos cresce 393% em um ano no RN, aponta Detran",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPajNXWjBka19rM2M5SmRSYzNFaE54eUg4WjdublFrOVBjTF9PUnJ4VklGNUNlZ2diUFBXcE1tcGNlM1JFN0t0NkFvNmNCUEpsNXZXTVpuanpKQVVGaFlJZTVHaW10V2twanVJUWJYUV9VWklCYkRwODlSTkhfM2diM1FXczJuYVZUeGFzWllLaE16OEZTV3M2Y0RjdzZISU5XRUE1eDk5Zm1COWFxdXRucnNrTDNaTGlnS0pObVAwRm54SFhyN1ItRtIB1wFBVV95cUxQdlM5UlAtTGJQOFFRNk9WbHR1X3hVYW1wN1JmS25sTjRkRUxSaVNDYWhLYUd1VDY4djVNeVhPVzQ3cW1MTUY5OTRNX1RsaFJDaWVPVmd4UWpISW5WX2VRS29pb3E4LURrYlNoWFNMZmpRc294alFjdVpPZWEwUV9lb2E1Qnc5QndhTHlEZi1sd0VBRU1ma0Z6SGRBV09BSjZvRFNUOE1TZEYyQi1pX0VjaTdTTzQ4d0NVMVVBQnpwUXFkSXJicF9xZkJKRmRJVzMyZVNaNDFkYw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS0JrU1FFVFo2UE1QM3N3MW9rQ3JZLTlNTkdxVHkxdi1uNnowUF82YlJuUjB2cml2T2JPQTZlYUQwTEljS3FyVmFmSWpuU1pCTHN6U2JDZEc5SjV5T1I4TTdJQ1Y5RDZHM21JUzIwUFljZU1nVDZYcmNjWFMwVmQtWmU4ZVdWT3p0Wm1QU1NkbTE2Q2E4Wk1NRmQwLVVaN29idnAteEZhZ1ljSGJXTlRSM3hrOTZHRXhiVjBDTjVSYzNzdTdDLVY2NWRUYzh1YndOUlJmUTFsenpSV3J00gHrAUFVX3lxTE9qcXZYZlR4dnVicEd4UnVyZTdDTkw1ZTFvX0xSb1dSRjEyY2UwQ2pPQy1zdEtDVGxsNkVrRWNKQ2ZEWXFhYjF5QkVwNnd3NjNPTVJhVnVZYzVaV29aYTc0NFZ2N1kwSHNVSG56MnplTkk4WDdFSnB3X2JZenVSWUc1U18yelNOQzVDVHZ2YUhHeS03d3RSRk1qTUxnVHM3X0oyTDhDektIWHQ2NDlUU1huYjNuOEZlMkVHR2tmcGswSURzTGdWWHp6U2RnekMxZHI2ZWlNZlE5clFDeHQtUmJhQVVVS3NhQW1XWTA?oc=5",
    "fonte": "g1"
   },
   {
    "area": "previdenciario",
-   "data": "2026-12-31",
-   "titulo": "Novas regras da aposentadoria pelo INSS começam a valer em 2027. Veja o que muda",
+   "data": "2027-01-01",
+   "titulo": "Alemanha começa a investir na futura aposentadoria de crianças a partir dos 6 anos",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONXRlbWhoMUlZbDY2RktWZzRqZldzcXFiNnBENS1pb2hWWWpDTEFIc3laTTAwWjVkQzVOVUYtMzRoTWNpSEwwSGM0dktwRFd1UHpPbEdyTVZVQXlEWWt4ZzVkSGY2RVNLVmJJYXU1V1d1Q0lKdUpXR09yUEdIcG5iNXo4Q1FkS2ZBdWxkcHlHT2dhbFlRRFlDTTFpQzhOQjZhSVBVc2ZhR1dheVVLM182OGE1eVVuVXBVaW0wQ1JkeEo1YXNLa081UkI3YUFxeVlleTFuTlBVQdIB5gFBVV95cUxNSWljbURoUndnZ3V5UmV2cUlZVm1yZ2pQWEtUNlV6c2haNlREOE5hRWNKcXIxRzJxUmRtUUc4TzM2MmVFbW1LdkRfS3htQmJsc0s1cXlOM2lfdjYxTXg0MkdfRWUzNGQ4djZyQ3QzejA4WHJlNURxb0dOLUpPUGRxaXpjV1B3WTNPYkxRSV9EenJpSnAyRWFtaHlQQ3N1LS1kc3R3LVFpdmtxa0RJbEF2VGtoSjBEdTR1eHZZZGtsdDdjbm9GZFo5WF9ZYzE3Y2VGQnotaGZVUV9CX0FfYkc2eWc2YTRRZw?oc=5",
-   "fonte": "Valor Econômico"
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb2xlN1c4ZENHR0xBVWNSbmZBT3M4cFpzYmlTa2Vxd1NOekhwR21tTjg0b1lVdldqeHhYal9QRWhrS3N2TXRKdkY5OUN1MmJHdFZoa19hdTA3bmJ1YWQ0cmdfeDlqOGN5Y2R6VVBrM3NPNEF2cWZaeThGNzVWWGhkaDVTQ0lGZGRXaDE2bWEtZ1NSUFZrdFUzTG5CRmlXZWpQTmdVcEkxYmxSbW1mdzhyOUhGbi1iU1psVmhUcVYteDNsNDRSVEx3a2N3Vk4taU9jeFlvcnd4RWwyVm9vbVhV?oc=5",
+   "fonte": "UOL Notícias"
   },
   {
    "area": "criminal",
    "data": "2026-12-31",
-   "titulo": "Pedido de revisão criminal sob relatoria de Kassio vira \"plano A\" de Bolsonaro no STF",
+   "titulo": "Sustentação oral em Habeas Corpus: entre a ampliação das garantias e a realidade da prestação jurisdicional",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSV91SXd1bFZBOGhQaUduLVhjamJaaXZUQmR4VFFIV0ppdEpiMUN3VkRIaWtVcXFBNzhpMFViUzBXeHo4Y3JBY2FlX2ppUFh3S1BLODJLWUdOMmsxNlhfalAtLXpsaENqY0lUTm5EZzE5aDRQem9KYU1OdWVZMzByWVVRVzdwa24yMFB5X3FCTy1PWFctYTFlbGlqZVJIejJyYW1DTHZnRlgxQ2VBNHNPUWtlRmlSMWNPWVJMMTIwbV96ekRPSWFLdzhVN1ozb093X3hZ?oc=5",
-   "fonte": "CNN Brasil"
-  },
-  {
-   "area": "trabalhista",
-   "data": "2026-12-30",
-   "titulo": "Mais tempo de licença paternidade: como a Justiça do Trabalho participa dessa mudança",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONHdfZVZUVldZUG9zMkFJUS1hMDgteFBUbURsekVxdTIxZmk0cmVqWkd6WkF0Ukd4bFphRjZZM2Q5VjFReGJ0MnhTejhSZVpkZW1XTjNmX01rSkFIbWxtM1NvY2hUcHhkN1ZuX0ZZM0c3TUNHZ1RzaDdXeTQwNXZVczZrUjBPY1JFNFMtcnpRZ0gtVERfdmlPQy1tVnZCUzUwRlJzbDQ5S1g5YWdfWVNxeE9PMnJfOFNSelNUZA?oc=5",
-   "fonte": "TRT8"
-  },
-  {
-   "area": "civel",
-   "data": "2026-12-27",
-   "titulo": "Vítima de injúria racial receberá R$ 20 mil por danos morais",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONG1pYTFGZTUyTThxR2pUTFRxTTlFazNtYUNURVVIQWs3bzNEMjJaM1k4UVJVcjBpVHBhQUN1OE1XZ0FfZmJnamZkc01uUU5GR1VObmw1VldZSmxCYUtCTnR0a1plRzZsT0RNcVdROUMwaWRaVmQ5SXI5ZWFhUldQd2p0dWxXN2dOZS10VEZNa2xhVkZsblNHLXBUbFhSaFdObWVUVw?oc=5",
-   "fonte": "Migalhas"
-  },
-  {
-   "area": "transito",
-   "data": "2026-12-30",
-   "titulo": "Detran divulga calendário para pagamento do licenciamento de 2027",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGJDQWNLNGk3bndOOGVMY19rWEZuUXp1dUZyQ1VER1dmMloxRjQ1bXBXbGZCSndsM0Zia2d5c3MzdkhXRXdlSTJRYTA4UGZOTTNpSDFCNlhGNmY2TFB6WDBHY29KTTBNT0RTWGxVbFpmTnlHSF80QjV5VXdQZGI4bzluSGs1cWozVS1qYXdrYkhLRlhnd0ZOUElGUlhrdUZSY2h1dlRGSElzODRwc0RVX3NqUkxqQXpzanZzbUVlV1FtNkRiSlhfTmpiTzIyeVh3SEdKZmE3c0ZQd9IB6AFBVV95cUxOeC1vMkpJam1oSERNbHZQWC1xN2pYbm9mMU1GTzI2QlpIRlZYTmZsWWZ4cXNxWnhicFBTMUxGOUg2UEdrYWx2MWV6UUN2b3VRRkJNXzhFVVhtMHV1N2REUVVvcDU3SXFkaW8xbU5CUm5BdUN5U1k4R1JHX2tuZ0RIQ3ROUTBRbktNQ1E2eDBaeUJNY0FvNDNJMEN1UGsxb1pjT08wbTRQRHQ5T2gxLWh1ZE5Gd0pPOWhjajMtN1JNN0VNT2s4YXEwV1phSGN1YVJjU0NpdUt5b3dQM0tIT3lZOGR2OThqbmJQ?oc=5",
-   "fonte": "g1"
-  },
-  {
-   "area": "previdenciario",
-   "data": "2026-12-31",
-   "titulo": "Mutirões do INSS crescem em 2026 em estratégia para reduzir fila de pedidos",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYlBMNlo4Y21FNFU3NWljSE1EMDdoeTQ5SW15NFJtaEZ5Vm1yNmNlcTZnX2ItcWIwSllnYkl5amNESDY5RFROQWt1cWd5WVM5UGttZWZzdlRvSVpCWU92UHROY0xvLVBTT2R0VUJucWc3T0VpX3Z2bTRIcXloTmFjTTNybC0yU25RQ1l3dDc4QWlwaWNVT3RveGlWZGItWFJRX0NvQV9ZZ1VlWHRDcnN4WlNCUTF2ZFpfV1RNS3ZfZTBlQWFpVHc?oc=5",
-   "fonte": "Folha de S.Paulo"
-  },
-  {
-   "area": "criminal",
-   "data": "2026-12-30",
-   "titulo": "Por risco de novos crimes, Justiça decreta prisão de suspeito de atear fogo a loja no Rio",
-   "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcksyR09qaVpHLVpwUXc3amlDSmJwTk96RWxwdXVKMEFpNldKX3BPQmRkVFN2cHJnSndLaHRJem5WYjFWVXdzRlFITE5PbjBCWmFNX3pDRGdqMEM5YmtLWm1wWXZSc1J6ZGUxbWg2WFF6d3VVTktqcjctcXE0aVRBRWFUTy1wQkptZkktbmRveURqTGszQ19jSlpsSmdha3JkQ3JESWkzb2RKZVJwak9HUTBLYzVSeDk4U3I4VWVRMGo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONVhyV2dWRDlKZE1TOXZROE5ILXBGTGE2VmRabzM3RWxNYS0xVHpndm53U05SaGJoTjRGSUFhMk14U3F6bmx1ejlEblBmVUhOXzhXTWVMa2NXYWg5RWp0N1dSRTFXTTZQZFNuR0xyQ3R2dHMxYW42SkZ6Y01UNjNfSVRpVFluNG8wSG81UnJYbVlhSzFjVmg5WlNvaGdUSzEyVEdrcFVieXpzS1dpeG4wVUdRUFUwNERkLTd4dmRmZHN2Z004akR5RjFtR2JzdV8tTGNtZVlJcFg?oc=5",
    "fonte": "Consultor Jurídico"
   },
   {
    "area": "trabalhista",
-   "data": "2026-12-30",
-   "titulo": "Trabalhadores de 125 cidades do Paraná podem sacar FGTS após chuvas",
+   "data": "2026-12-31",
+   "titulo": "Caixa libera Saque Calamidade do FGTS de até R$ 6,2 mil para moradores de Santo Anastácio; veja como pedir",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeU1wNmxUcDlVMk9CcnliU2ltM3lRNUR2Vlg0d1NKVDZnbTNDNzJaYTZ4Y0VWOVQzYlRQRW9sZHl0UWtDNzg0cVRvMDVaUlNnNXUxeG9PUG1DcTRwQ2NWT1FWbWRxVHRrdEQzenllWnVOdEtUcjlMUTRtYXBhV3hVVVpLOFoteXdJS3JnN3RZSUJ1M2pZYm84WGJoVmQwem5pNlZnTVZia3dlUVBrM213QjJ5dE0tMHNFNjMxR082bU9CMmNnRWM1UlhZaVpyMWFwM0Y0Ymk0b1fSAecBQVVfeXFMUGpPaVRzVzdNUGFoeHBOalpYdm96OURRNm5QdWUxTzlhNmlCVHNpcnlPbjdmaGVEVDI2cHNrZWp3MkNHUzB2aWdtemh0SGpET0xzdVEyUVM0cEZuTjh2TmxGVnVzd3g4V1h1QkZFTDBYVDhJQkFRTjM3NmxuM1FYSUNvSERqbmFoUEdBZVdpaUdRVkxwbWtfTWFmQ2lVdTZvY0JRV1FVVURhR2VnODEyRTVOZW9pN1FtcmtFTEFwNFdVQWo1NjV3RnpZYWZWRDNnRW5XMHR6SmllUTh3UFJJclhDeHNGUGsw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUVR0OEZnSXA5OGI2djdxd1g1ZmRjR0xOTmZmcnIySG5wUW92U3ZYbHAwOGF5cFcyb2ZQUG1jOUNkYURfd0Vub0g1TldlUnp4aGluaXhBSnl1aFlFVEFBNkhDRzh5S0dUNEdRdEltLTlESlhsWFltRXhyN2hPcXhCbTYtU3RzR0FpbVRjN3YtVXBJYU5zU2RacDBsQ3RjNUVnSDBBd1NPV1pBMjVjUDFzSnBXS1NfYnlZTFRvYzkzZnIzUHU0eHdrRF9Jal8tUWRVTlhJR290cEJPNXM5VzFmVGhydkhOS2NmQllrN1pLMGZUdHFqNjNxVE9mVHliQTRDWnZjTXY4bldoQ0RGNlHSAZwCQVVfeXFMT29xekQ4eVpEVXI3NHlxVFZhbHZsSHdtSzZEZGFZZy1GSUVZaE5hRVFSSzRqZ19lMGhNaWtWMU1LbU5OQmxBN19EbGlBbzdiZDdfMklDLXM3OG5naWdlOWt3cUUxMV9fdGVJaFZVclR1Q3cxTGtYc2NFczZDRFlrckJyV1lJQTRoYWdnX2RwQk42TkJ0b1BNcXlXZHdtQldNQ0tzT0Y2UllUVU5uMjNva1N0TXFQUlBldDZkM2JkV1VQbmI4ZFkwVmtHeVIxbVlVeEY2RXYwMWlUd0VIVW0wOWI0SXc0eUFlRkZCQ0JwUjN2Z25McTVOZHlTaDk0ZlcxOFp1dHI0NU9ZWnBsbjlQQTRCd29KbmEzNllGN2g?oc=5",
    "fonte": "g1"
   },
   {
    "area": "civel",
-   "data": "2026-12-27",
-   "titulo": "Xuxa pode perder indenização por vídeo sobre \"demônio\" após decisão do STF",
+   "data": "2026-12-28",
+   "titulo": "Vizinhos de Joinville processam família pela fumaça do fogão a lenha, a perícia aprova a chaminé e a Justiça nega a indenização e o pedido para apagar o fogo",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaHBvTzZVdnhqNl9lQlkweTBRUVM2U1kzRHcxdG9Ia3ZxdHBfS0ZVd2VtNzIzaWNGNTJPT3UwRW1RaDh1Ull2MFpKbkF0RWJaRjRJREE2bHppZjU2TXB4VGtJbTRvQTVKQ2ltWHJQQXo1eTlxTjBEd0dPQm5iMHJueGhCYUJKU0NrWVBQSUxqSTZEQ3lnYW4zSTkyeEFGZU5MdzhSeHdHY05sMnNkZUo0TFUtenZrdGl4UVBGeUpjZVdYVmM?oc=5",
-   "fonte": "Metrópoles"
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVFnNi02OVhtcDVsMkdta3liaV9ub2xaNHRncGxrNEV2Sml4djFTTnY5bUlsZm0yTG5KQjltanpvMkE5SXhNakxUTTFSNVlNRk1QUE9UN0FNYkZfYkJsUHJpeXdyZE1XSFdqNjJQR2VtMUZvMHpoTFlOaC1KM1pkUU5fY0JXTmpjVXI2LVlpNmh2QWxENXIyR05HdUpLUXBNMno0VTE5RE9tUVIxVFc0?oc=5",
+   "fonte": "Correio Braziliense"
   },
   {
    "area": "transito",
-   "data": "2026-12-30",
-   "titulo": "UAI Poços de Caldas amplia oferta de serviços de trânsito de Botelhos no Sul de Minas",
+   "data": "2026-12-31",
+   "titulo": "Provas teóricas da CNH poderão ser feitas em autoescolas da Bahia; entenda o que muda",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT09lRUkyMXM1anU5cUFWcWhCRnBmemQ2LXpqRGR4bm54bndvdEppbWNVYVpUMmxTMjB3V0JzVFpZMFptOWwyVTJnaDJKcndrb1AwdkFyaDd2bnlPdllKOXo3bEFBUHJPN2tocGhpRkhSVjl6SkJIZkxxZmJhOFpaT3hzZVpJVTYzdVFDWUZDZnM5QllQdXNuRGhLb0ZYSEQ4Y21ndERUNV9nOFBxN01qeE5sQlVCQ2I4VlYwa3JOZG9hb2tzY3I4?oc=5",
-   "fonte": "Agência Minas"
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORld6bHdELXZyNUxrc092X0VJNHNEbjZhcG9GbnNHaTh3UERtT1BmMWhLZC1MOHJWZ0FESjZTMm9hMDQ3c1JvNU5jTGRiODNoejFaSkotTTFHTGxtNlI3d3h5R3ZDSjBJV1ozcl81WWg1cTFVek81dTJyZjdlWWZ6c2diejNUeGt3M0tEMy1CbUE2Mzl6cGxldmktekFObWxLb1h5WlhfU3BNN0lPSFdnd1VDSktQWlJ0R3BlM9IBywFBVV95cUxQa2lRSG5SRzR0a0EwazBCcW1hZkpZN19PNVFScjFXSUdLWFFRcnY5eGM3b0pveTVSanB5N3huT1JicTZ5MUdxUHFWbTlqMTlhSjl5aGdYUnBKRU5GTzFIbVpYaFA4eXJtNHZuZmhtSWduTUdfNzdLUGh0YzgybjRWVGZOQThpYl9DOG40LTBoSlpXSlJVSkxOSWdHN0I4VEdEc3hyR2lsclpLdDEwR1hMMnJjdGV1blliUldZdEZYejh0Y3VQTGZjWXpnbw?oc=5",
+   "fonte": "g1"
   },
   {
    "area": "previdenciario",
-   "data": "2026-12-30",
-   "titulo": "Condenado por trama golpista, Silvinei Vasques perde aposentadoria de R$ 23 mil",
+   "data": "2027-01-01",
+   "titulo": "De benefício do INSS ao PIS/Pasep, veja o que muda com o salário mínimo de R$ 1.743 que entra em vigor hoje",
    "resumo": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaWtYcHJJaTR0WWFHMkFDX0JlanhpOXEweEc3SEwyUFFIOVdqQlB3UWdnVWEzRHl5ZU1YWjlFajl6M1V5OXkyQjFBQTZpektMOWFxUERLbW5fMlczYXpvTVoxck4xc1ppLWRkLU5VUTNuRXlKQVRNdldjYkFvdEIyU2dFcGIxVXZ0STd6aUgxT2hBYXBlb2dqaTdBZ3N2eXo1Mi1mMTdUUFltS0FOYTFrWWhSQzh5VEgzcnBrWVotdzdYOXlCcmllV3RWMTV2THNicVNNWldB0gHkAUFVX3lxTE12VWpmV2tqNkNjbFZDWXgxRXdleU9sb2kxOUlyanU5TUR4WGFDZ2YzRndQNnRtOGN6VUpSblZ3Y2VFRzZGUjV3QVR2UVFFOEc4Y3BrVWFVbXVWWVFYNVRBOV96ODQ1VnQ3aWpXdlpVNzZpUzcxOW1WNkhoa2plUE40MDAxNElsNVpiRVZJamZNWkFDU0NwcTFlZjhpbGRpeEtHbzQ2LVBzU0pQaTlLdHBJYmh2YkZza0NkdllwWlJuUkYzcERBemVKVk9YbDkxX3RMZ0V0cnJDRjBJUWJsVmdLOWFBVA?oc=5",
-   "fonte": "g1"
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGE2QnptdzJHZmt1cVlOMElOQ1Rqa2V3eHduZENPZlZLZ29hYjhtckdFSmxTTnVMVVNEQmYtMWpYd3FFUHZQWnppSEpQRXVlYzRFamUzX0hkVldnelBKNmtHN3pjUUxGMmxCSHZJVzZmVnl1OU82d2NXR3p0MElrdjhkSlRsZ09UWWgxc1FrX2RHQy05MDJpazFDTy1XTks4UGZ6d0I1dEprU2Y4dVFPalBCN3AwLWZ4UWhmMWJVRGJISE9XRFNnVDdldlJEZUUxWnhEY01ob0VPZmpVSHY5elNleWM5Mmg3Y0ZhU2RSa29EbVRp0gGDAkFVX3lxTE50RjJLMkhpTENrSmIxWkJjNDlnYUlkbnY0OGFTeWFSUDhvaW5WMnhEY1hMZTBCWFlpMUNjcW9ERVFYbE5fRGZsNWVLZkF1d0JhX0ktX29nd1VYdzhDYS1vVXp6WVV0SFV2cWczN2JJZWFTSVp0N2xPNXlsaEVVZjBKR01MZnFCWnVFS3ZHVmt6NUp1YjBhM3daSkthNVNlM3J1aU8xVTNoYzdDWDJEdV9ZaUt3UjdzWUFuVUtpWFlZQWJ1TnpneF9DdWZWMXRMSFN4ZTNLeU55TC16QUpqd1p4Rmh0dldYZ3VnSmdwNDhoLWZEcGF3eDY0VWE3em1IcUZreDQ?oc=5",
+   "fonte": "O GLOBO"
   }
  ]
 }
